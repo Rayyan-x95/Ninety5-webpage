@@ -34,7 +34,7 @@ const aboutSchema = {
     "founder": {
       "@type": "Person",
       "@id": "https://rayyan.ninety5.in/#person",
-      "name": "M Mohammed Rayyan",
+      "name": "Mohammed Rayyan M",
       "jobTitle": "Founder & Design Lead"
     }
   }
@@ -56,7 +56,7 @@ const CAPABILITIES = [
   {
     num: "2023",
     title: "Founded",
-    body: "Mohammed Rayyan established Ninety5 with a vision to strip away the unnecessary and build digital experiences with raw, unapologetic impact.",
+    body: "Mohammed Rayyan M established Ninety5 with a vision to strip away the unnecessary and build digital experiences with raw, unapologetic impact.",
     alt: false,
   },
   {
@@ -131,7 +131,7 @@ export default function AboutPage() {
                 marginBottom: "2rem",
               }}
             >
-              Ninety5 is a brutalist design and engineering collective founded in 2023 by Mohammed Rayyan.
+              Ninety5 is a brutalist design and engineering collective founded in 2023 by Mohammed Rayyan M.
             </p>
             {/* Body */}
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
@@ -143,7 +143,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 800 }}
                 >
-                  Mohammed Rayyan
+                  Mohammed Rayyan M
                 </a>{" "}
                 in 2023, Ninety5 has delivered 400+ designs to over 100 clients globally. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
               </p>

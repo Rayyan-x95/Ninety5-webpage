@@ -379,7 +379,7 @@ export default async function BlogPostPage({ params }: Props) {
                   <span className={styles.authorName} itemProp="name">{post.author.name}</span>
                   <span className={styles.authorRole} itemProp="jobTitle">{post.author.role}</span>
                   <p style={{ fontSize: "0.78rem", color: "var(--color-muted, #888)", margin: "0.35rem 0 0.5rem", lineHeight: 1.5, maxWidth: "480px" }}>
-                    M Mohammed Rayyan is the Founder of Ninety5 Studio with 5+ years designing high-performance SaaS products and brand systems for 30+ global clients across the US, UK, and MENA.
+                    Mohammed Rayyan M is the Founder of Ninety5 Studio with 5+ years designing high-performance SaaS products and brand systems for 30+ global clients across the US, UK, and MENA.
                   </p>
                   <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
                     <a href="https://rayyan.ninety5.in" target="_blank" rel="noopener noreferrer" style={{ fontSize: "0.72rem", color: "var(--color-brand-blue)", textDecoration: "none", fontWeight: 700, letterSpacing: "0.04em" }} itemProp="url">Portfolio ↗</a>

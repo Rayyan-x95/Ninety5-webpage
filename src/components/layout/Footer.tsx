@@ -21,7 +21,7 @@ const FOOTER_LINKS = {
     { label: "Products of Ninety5", href: "/products" },
     { label: "Ujrat — Free Invoicing SaaS", href: "https://ujrat.ninety5.in" },
     { label: "About us", href: "/about" },
-    { label: "Founder — Mohammed Rayyan", href: "https://rayyan.ninety5.in" },
+    { label: "Founder — Mohammed Rayyan M", href: "https://rayyan.ninety5.in" },
     { label: "Our process", href: "/process" },
     { label: "Selected work", href: "/work" },
     { label: "Blog", href: "/blog" },

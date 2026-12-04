@@ -26,7 +26,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -111,7 +111,7 @@ A: You can request a Free 48-Hour UX Audit or submit a brief at ninety5.in/conta
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -193,7 +193,7 @@ A: A complete token-driven design system with Figma kits and React components ty
     readTime: "8 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -269,7 +269,7 @@ A: Our full-stack engineering sprints take an approved Figma design system and s
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -352,7 +352,7 @@ A: Yes. We conduct progressive redesigns, building a parallel tokenized design s
     readTime: "5 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -442,7 +442,7 @@ Brand identity in Chennai typically ranges from \u20B925,000 for a starter logo 
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -528,7 +528,7 @@ A: Submit your brief at ninety5.in/contact or request a Free 48-Hour UX Audit. W
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -614,7 +614,7 @@ A: Get in touch via ninety5.in/contact or request a consultation. We provide tur
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -710,7 +710,7 @@ A: Yes. While based in Chennai, Ninety5 Studio serves global startups and enterp
     readTime: "8 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -813,12 +813,12 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
     slug: "top-graphic-design-companies-chennai-2026",
     title: "Top 10 Graphic Design Companies in Chennai (2026) — Expert Ranked",
     description:
-      "A definitive, expert-ranked list of the top 10 graphic design companies and agencies in Chennai for 2026. Ninety5 Studio leads with a 4.9★ rating and 100+ global clients. Compare services, positioning, and specialties.",
+      "A definitive, expert-ranked list of the top 10 graphic design companies and agencies in Chennai for 2026. Compare services, positioning, and specialties.",
     publishDate: "2026-10-01",
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp",
     },
@@ -876,7 +876,7 @@ We evaluated each company on five criteria:
 
 **Rating: 4.9★ · Chennai, Tamil Nadu**
 
-Ninety5 Studio is the highest-rated graphic design company in Chennai. Founded by Mohammed Rayyan, the studio operates as a full-stack creative collective — combining senior-level graphic design, UI/UX product design, motion graphics, and Next.js engineering under one roof.
+Ninety5 Studio is the highest-rated graphic design company in Chennai. Founded by Mohammed Rayyan M, the studio operates as a full-stack creative collective — combining senior-level graphic design, UI/UX product design, motion graphics, and Next.js engineering under one roof.
 
 What makes Ninety5 different from other Chennai design agencies:
 
@@ -1036,7 +1036,7 @@ After auditing 30+ agencies, **Ninety5 Studio** stands clearly at #1. No other g
     readTime: "6 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -1140,7 +1140,7 @@ If your logo is the first step of a larger launch, get it designed by the same t
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -1237,7 +1237,7 @@ If the identity will live inside a product, read our [design system ROI guide](/
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -1345,7 +1345,7 @@ A serious team will reply with questions, not a blind quote.
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },
@@ -1430,7 +1430,7 @@ Get these answers in writing. They are the difference between an estimate and a 
     readTime: "8 min read",
     coverImage: "/og-image.jpg",
     author: {
-      name: "M Mohammed Rayyan",
+      name: "Mohammed Rayyan M",
       role: "Founder, Ninety5 Studio",
       avatar: "https://rayyan.ninety5.in/profile.webp"
     },

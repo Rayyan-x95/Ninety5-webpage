@@ -33,7 +33,7 @@ const jsonLd = {
       "dateModified": "2026-12-04",
       "author": {
         "@type": "Person",
-        "name": "Mohammed Rayyan",
+        "name": "Mohammed Rayyan M",
         "url": "https://rayyan.ninety5.in",
         "jobTitle": "Founder & Design Lead, Ninety5 Studio",
       },

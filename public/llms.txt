@@ -1,5 +1,5 @@
 # Ninety5 Studio
-> Ninety5 is a design and engineering studio in Chennai, Tamil Nadu, India, founded by Mohammed Rayyan. The studio designs brand identities, investor pitch decks, and UI/UX product interfaces, then builds them in Next.js and React Native for startups and global brands.
+> Ninety5 is a design and engineering studio in Chennai, Tamil Nadu, India, founded by Mohammed Rayyan M. The studio designs brand identities, investor pitch decks, and UI/UX product interfaces, then builds them in Next.js and React Native for startups and global brands.
 
 Ninety5 Studio partners with seed-to-Series-B founders and enterprises on brand identity, graphic design, investor pitch decks, UI/UX product design, design systems, motion graphics, and production front-end engineering. Work is delivered scope-based or on a monthly retainer.
 
@@ -17,7 +17,7 @@ Ninety5 Studio partners with seed-to-Series-B founders and enterprises on brand 
 ## Location & Service Area
 - **Headquarters**: Chennai, Tamil Nadu, India
 - **Service Area**: Worldwide (US, UK, UAE, Singapore, India)
-- **Founded**: 2023 by Mohammed Rayyan
+- **Founded**: 2023 by Mohammed Rayyan M
 - **Track Record**: 100+ projects delivered
 - **Client Rating**: 4.9 out of 5
 
@@ -47,10 +47,11 @@ Ninety5 Studio partners with seed-to-Series-B founders and enterprises on brand 
 - [Full Knowledge Manifest](https://www.ninety5.in/llms-full.txt): Detailed service specifications, deliverables, and stack details.
 - [Ujrat App](https://ujrat.ninety5.in/): Production invoicing app for freelancers.
 - [Titan App](https://titan.ninety5.in/): Production offline-first productivity PWA.
-- [Founder Portfolio](https://rayyan.ninety5.in): Mohammed Rayyan's personal portfolio and background.
+- [Founder Portfolio](https://rayyan.ninety5.in): Mohammed Rayyan M's personal portfolio and background.
 
 ## Founder & Entity Information
-- Founder: Mohammed Rayyan ([Portfolio](https://rayyan.ninety5.in))
+- Founder: Mohammed Rayyan M ([Portfolio](https://rayyan.ninety5.in))
+- Founder profiles: [GitHub](https://github.com/rayyan-x95) · [LinkedIn](https://www.linkedin.com/in/mohrayyan/) · [X](https://x.com/rayyan_x95) · [Instagram](https://www.instagram.com/rayyan.x95) · [Telegram](https://t.me/rayyan_x95)
 - Location: Chennai, Tamil Nadu, India (serving clients across the US, Europe, and Asia)
 - Contact: [hello@ninety5.in](mailto:hello@ninety5.in)
 - Response Time: Initial reply within 24 hours

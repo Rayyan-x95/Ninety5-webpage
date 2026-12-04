@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   description:
     "Ninety5 is Chennai's product design & graphic design studio for SaaS founders. Brand identity, pitch decks, UI/UX & Next.js builds. Book a free 48h audit.",
-  authors: [{ name: "Mohammed Rayyan", url: "https://rayyan.ninety5.in" }],
-  creator: "Mohammed Rayyan",
+  authors: [{ name: "Mohammed Rayyan M", url: "https://rayyan.ninety5.in" }],
+  creator: "Mohammed Rayyan M",
   publisher: "Ninety5 Studio",
   alternates: {
     canonical: "https://www.ninety5.in",
@@ -94,16 +94,19 @@ const jsonLd = {
         "height": 100
       },
       "image": "https://www.ninety5.in/og-image.jpg",
-      "description": "Ninety5 is Chennai's #1 rated graphic design company delivering brand identity, investor pitch decks, UI/UX product design, motion graphics, and Next.js development for tech startups and global brands.",
+      "description": "Ninety5 is a graphic design and product design studio in Chennai delivering brand identity, investor pitch decks, UI/UX product design, motion graphics, and Next.js development for tech startups and global brands.",
       "founder": {
         "@type": "Person",
-        "name": "Mohammed Rayyan",
+        "name": "Mohammed Rayyan M",
         "url": "https://rayyan.ninety5.in",
         "jobTitle": "Founder & Design Lead",
         "sameAs": [
           "https://www.linkedin.com/in/mohrayyan/",
           "https://github.com/rayyan-x95",
-          "https://www.instagram.com/rayyan.x95"
+          "https://www.instagram.com/rayyan.x95",
+          "https://x.com/rayyan_x95",
+          "https://t.me/rayyan_x95",
+          "https://rayyan.ninety5.in"
         ]
       },
       "sameAs": [
@@ -224,7 +227,7 @@ const jsonLd = {
       "@id": "https://www.ninety5.in/#localbusiness",
       "name": "Ninety5 Studio",
       "alternateName": ["Ninety5", "Ninety5 Design Studio", "Ninety5 Creative Studio"],
-      "description": "Ninety5 is the #1 rated graphic design company in Chennai, Tamil Nadu, specializing in brand identity, logo design, pitch decks, UI/UX product design, motion graphics, and web development.",
+      "description": "Ninety5 is a graphic design and product design studio in Chennai, Tamil Nadu, specializing in brand identity, logo design, pitch decks, UI/UX product design, motion graphics, and web development.",
       "image": [
         "https://www.ninety5.in/og-image.jpg",
         "https://www.ninety5.in/logo-header.png"
@@ -277,9 +280,16 @@ const jsonLd = {
       ],
       "founder": {
         "@type": "Person",
-        "name": "Mohammed Rayyan",
+        "name": "Mohammed Rayyan M",
         "url": "https://rayyan.ninety5.in",
-        "jobTitle": "Founder & Design Lead"
+        "jobTitle": "Founder & Design Lead",
+        "sameAs": [
+          "https://www.linkedin.com/in/mohrayyan/",
+          "https://github.com/rayyan-x95",
+          "https://www.instagram.com/rayyan.x95",
+          "https://x.com/rayyan_x95",
+          "https://t.me/rayyan_x95"
+        ]
       },
       "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 5, "maxValue": 20 },
       "foundingDate": "2023",
