@@ -18,18 +18,17 @@ const FOOTER_LINKS = {
     { label: "UX Research", href: "/services/ux-research" },
   ],
   Company: [
-    { label: "Products of Ninety5", href: "/products" },
-    { label: "Ujrat — Free Invoicing SaaS", href: "https://ujrat.ninety5.in" },
-    { label: "About us", href: "/about" },
-    { label: "Founder — Mohammed Rayyan M", href: "https://rayyan.ninety5.in" },
-    { label: "Our process", href: "/process" },
-    { label: "Selected work", href: "/work" },
+    { label: "About", href: "/about" },
+    { label: "Process", href: "/process" },
+    { label: "Work", href: "/work" },
+    { label: "Products", href: "/products" },
     { label: "Blog", href: "/blog" },
-    { label: "Top 10 Chennai", href: "/top-graphic-design-companies-chennai" },
     { label: "Testimonials", href: "/testimonials" },
+    { label: "Top 10 Agencies in Chennai", href: "/top-graphic-design-companies-chennai" },
     { label: "FAQ", href: "/faq" },
     { label: "Contact", href: "/contact" },
-    { label: "Pricing", href: "/pricing.md" },
+    { label: "Founder — Mohammed Rayyan M", href: "https://rayyan.ninety5.in" },
+    { label: "Ujrat — Free Invoicing SaaS", href: "https://ujrat.ninety5.in" },
   ],
   Legal: [
     { label: "Privacy Policy", href: "/legal/privacy-policy" },
@@ -105,7 +104,7 @@ export default function Footer() {
               Ready to build something great? We&apos;d love to hear about your
               project.
             </p>
-            <a href="#contact" className="btn btn-accent" id="footer-cta-btn">
+            <a href="/contact" className="btn btn-accent">
               Start a project
             </a>
             <div className={styles.email}>
@@ -119,10 +118,10 @@ export default function Footer() {
       <div className={styles.bottomBar}>
         <div className={`container ${styles.bottomInner}`}>
           <span className={styles.copyright}>
-            © {new Date().getFullYear()} Ninety5 Studio. All rights reserved.
+            © {new Date().getFullYear()} Ninety5 Studio
           </span>
-          <span className={styles.copyright} style={{ textTransform: "none" }}>
-            Ninety5 Studio • Chennai, India • hello@ninety5.in
+          <span className={styles.copyright}>
+            Chennai, India · hello@ninety5.in
           </span>
         </div>
       </div>
