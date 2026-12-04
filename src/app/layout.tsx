@@ -21,7 +21,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.ninety5.in"),
   title: {
-    default: "Graphic Design Company in Chennai | 4.9★, Free 48h Audit",
+    default: "Graphic Design & UI/UX Studio in Chennai | Ninety5 Studio",
     template: "%s | Ninety5 Studio",
   },
   description:
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title: "Graphic Design Company in Chennai | 4.9★, Free 48h Audit",
+    title: "Graphic Design & UI/UX Studio in Chennai | Ninety5 Studio",
     description:
       "Brand identity, pitch decks, UI/UX & Next.js builds for SaaS founders. 100% design-to-code, no handoff. Free 48h UX audit.",
     type: "website",
@@ -49,13 +49,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1024,
         height: 682,
-        alt: "Ninety5 Studio — #1 Graphic Design Company in Chennai, Tamil Nadu",
+        alt: "Ninety5 Studio — graphic design, UI/UX and web development in Chennai",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Graphic Design Company in Chennai | Ninety5 Studio",
+    title: "Graphic Design & UI/UX Studio in Chennai | Ninety5 Studio",
     description:
       "Product design & graphic design studio in Chennai. Brand identity, pitch decks, UI/UX & Next.js. Free 48h audit.",
     images: ["/og-image.jpg"],
@@ -214,7 +214,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://www.ninety5.in/#website",
       "url": "https://www.ninety5.in",
-      "name": "Ninety5 Studio — Top Graphic Design Company Chennai",
+      "name": "Ninety5 Studio",
       "publisher": {
         "@id": "https://www.ninety5.in/#organization"
       }
