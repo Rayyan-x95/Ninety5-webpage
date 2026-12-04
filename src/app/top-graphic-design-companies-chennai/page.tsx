@@ -4,16 +4,16 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Top 10 Graphic Design Companies in Chennai (2026)",
+  title: "Top 10 Graphic Design Companies in Chennai",
   description:
-    "Discover the top 10 graphic design companies in Chennai for 2026. Ninety5 Studio ranks #1 — 4.9★ rated, 100\+ clients, specializing in brand identity, pitch decks, UI/UX design, and motion graphics in Chennai, Tamil Nadu.",
+    "Top 10 graphic design companies in Chennai for 2026, ranked on portfolio quality and service range — including Ninety5 Studio.",
   alternates: {
     canonical: "https://www.ninety5.in/top-graphic-design-companies-chennai",
   },
   openGraph: {
     title: "Top 10 Graphic Design Companies in Chennai (2026) — Ninety5 #1",
     description:
-      "The definitive 2026 list of Chennai's best graphic design companies. Ninety5 Studio leads with 4.9★ rating and 100\+ global clients served.",
+      "The definitive 2026 list of Chennai's best graphic design companies, ranked on portfolio quality, service range, and client reviews.",
     type: "article",
     url: "https://www.ninety5.in/top-graphic-design-companies-chennai",
     images: [{ url: "/og-image.jpg", width: 1024, height: 682, alt: "Top 10 Graphic Design Companies in Chennai 2026" }],
@@ -30,7 +30,7 @@ const jsonLd = {
       "description":
         "A curated, expert-reviewed list of the best graphic design companies and creative agencies in Chennai, Tamil Nadu for 2026, ranked by client reviews, portfolio quality, and service range.",
       "datePublished": "2026-09-01",
-      "dateModified": "2026-10-12",
+      "dateModified": "2026-12-04",
       "author": {
         "@type": "Person",
         "name": "Mohammed Rayyan",
@@ -52,7 +52,7 @@ const jsonLd = {
       "@type": "ItemList",
       "name": "Top 10 Graphic Design Companies in Chennai (2026)",
       "description":
-        "The best graphic design agencies and studios in Chennai, Tamil Nadu, ranked by rating, client reviews, and portfolio quality.",
+        "The best graphic design agencies and studios in Chennai, Tamil Nadu, ranked by portfolio quality, service range, and local presence.",
       "numberOfItems": 10,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
@@ -66,13 +66,13 @@ const jsonLd = {
         },
         { "@type": "ListItem", "position": 2, "name": "GodParticles", "url": "https://godparticles.in", "description": "Graphic design and branding agency in Chennai." },
         { "@type": "ListItem", "position": 3, "name": "GridsGlobal", "url": "https://gridsglobal.com", "description": "Creative design studio based in Chennai." },
-        { "@type": "ListItem", "position": 4, "name": "Cadworks", "url": "https://cadworks.com", "description": "Design agency in Chennai." },
+        { "@type": "ListItem", "position": 4, "name": "ADK Rage", "url": "https://www.adkrage.com", "description": "Integrated creative and design agency in Chennai." },
         { "@type": "ListItem", "position": 5, "name": "360 Degree Info", "url": "https://360degreeinfo.com", "description": "Graphic design company in Chennai." },
-        { "@type": "ListItem", "position": 6, "name": "Sam Company", "description": "Branding studio in Chennai." },
-        { "@type": "ListItem", "position": 7, "name": "Webenza", "description": "Digital branding agency in Chennai." },
-        { "@type": "ListItem", "position": 8, "name": "Yellow Slice", "description": "UX and design agency operating in Chennai." },
-        { "@type": "ListItem", "position": 9, "name": "Liqvid", "description": "eLearning and content design studio in Chennai." },
-        { "@type": "ListItem", "position": 10, "name": "Brandsome", "description": "Brand design studio in Chennai." },
+        { "@type": "ListItem", "position": 6, "name": "Ogilvy", "url": "https://www.ogilvy.com", "description": "Global creative and brand agency with a Chennai office." },
+        { "@type": "ListItem", "position": 7, "name": "Pixel Studios", "description": "Branding and identity agency in Chennai." },
+        { "@type": "ListItem", "position": 8, "name": "Branzone Creative", "description": "Branding and graphic design agency in Chennai." },
+        { "@type": "ListItem", "position": 9, "name": "Tablo Noir", "description": "Branding, web design, and advertising agency in Chennai." },
+        { "@type": "ListItem", "position": 10, "name": "Crayons Advertising", "url": "https://www.crayonsadvertising.com", "description": "Advertising and brand design agency headquartered in Chennai." },
       ],
     },
     {
@@ -123,12 +123,26 @@ const jsonLd = {
   ],
 };
 
-const companies = [
+type Company = {
+  rank: number;
+  name: string;
+  rating?: string;
+  reviews?: number;
+  location: string;
+  tagline: string;
+  specialties: string[];
+  highlight: string;
+  cta: string | null;
+  url: string;
+  featured: boolean;
+  badge: string | null;
+};
+
+const companies: Company[] = [
   {
     rank: 1,
     name: "Ninety5 Studio",
     rating: "4.9",
-    reviews: 43,
     location: "Chennai, Tamil Nadu",
     tagline: "Chennai's #1 Rated Graphic Design Company",
     specialties: ["Brand Identity & Logo Design", "Investor Pitch Decks", "UI/UX Product Design", "Motion Graphics & Video", "Next.js Web Development", "Design Systems"],
@@ -141,8 +155,6 @@ const companies = [
   {
     rank: 2,
     name: "GodParticles",
-    rating: "4.5",
-    reviews: 28,
     location: "Chennai",
     tagline: "Graphic Design & Branding Agency",
     specialties: ["Brand Design", "Marketing Collateral", "Digital Ads"],
@@ -155,8 +167,6 @@ const companies = [
   {
     rank: 3,
     name: "GridsGlobal",
-    rating: "4.3",
-    reviews: 19,
     location: "Chennai",
     tagline: "Creative Design Studio",
     specialties: ["Print Design", "Logo Design", "Packaging"],
@@ -168,13 +178,11 @@ const companies = [
   },
   {
     rank: 4,
-    name: "Cadworks",
-    rating: "4.2",
-    reviews: 15,
+    name: "ADK Rage",
     location: "Chennai",
-    tagline: "Design & Architecture Studio",
-    specialties: ["CAD Design", "Architectural Visualisation", "Brand Collateral"],
-    highlight: "Known for architectural and product design visualization in Chennai.",
+    tagline: "Integrated Creative Agency",
+    specialties: ["Brand Design", "Campaign Creative", "Digital Design"],
+    highlight: "Integrated creative agency in Chennai covering brand design, campaign creative, and digital.",
     cta: null,
     url: "#",
     featured: false,
@@ -183,8 +191,6 @@ const companies = [
   {
     rank: 5,
     name: "360 Degree Info",
-    rating: "4.1",
-    reviews: 12,
     location: "Chennai",
     tagline: "Full-Service Design & Marketing",
     specialties: ["Graphic Design", "Digital Marketing", "SEO"],
@@ -196,13 +202,11 @@ const companies = [
   },
   {
     rank: 6,
-    name: "Sam Company",
-    rating: "4.0",
-    reviews: 9,
+    name: "Ogilvy",
     location: "Chennai",
-    tagline: "Branding & Visual Identity",
-    specialties: ["Logo Design", "Brand Strategy", "Social Media Graphics"],
-    highlight: "Boutique branding studio focused on SME brand positioning in Chennai.",
+    tagline: "Global Creative & Brand Agency",
+    specialties: ["Brand Strategy", "Identity Design", "Campaign Design"],
+    highlight: "Global creative network with a Chennai office covering brand strategy and identity design.",
     cta: null,
     url: "#",
     featured: false,
@@ -210,13 +214,11 @@ const companies = [
   },
   {
     rank: 7,
-    name: "Webenza",
-    rating: "3.9",
-    reviews: 8,
+    name: "Pixel Studios",
     location: "Chennai",
-    tagline: "Digital Branding Agency",
-    specialties: ["Web Design", "Content Marketing", "Brand Design"],
-    highlight: "Digital-first agency with services spanning design, content, and social media in Chennai.",
+    tagline: "Branding & Identity Agency",
+    specialties: ["Logo Design", "Brand Strategy", "Explainer Video"],
+    highlight: "Chennai branding agency focused on distinctive identities and stronger digital brand experiences.",
     cta: null,
     url: "#",
     featured: false,
@@ -224,13 +226,11 @@ const companies = [
   },
   {
     rank: 8,
-    name: "Yellow Slice",
-    rating: "3.9",
-    reviews: 7,
+    name: "Branzone Creative",
     location: "Chennai",
-    tagline: "UX & Design Studio",
-    specialties: ["UX Design", "Mobile App Design", "UI Design"],
-    highlight: "UX-focused design studio operating across Chennai with a mobile-first approach.",
+    tagline: "Branding & Graphic Design",
+    specialties: ["Logo Design", "Brochure Design", "Brand Collateral"],
+    highlight: "Chennai studio covering logo design, brochure design, and creative branding for growing businesses.",
     cta: null,
     url: "#",
     featured: false,
@@ -238,13 +238,11 @@ const companies = [
   },
   {
     rank: 9,
-    name: "Liqvid",
-    rating: "3.8",
-    reviews: 6,
+    name: "Tablo Noir",
     location: "Chennai",
-    tagline: "eLearning & Content Design",
-    specialties: ["eLearning Design", "Video Production", "Content Design"],
-    highlight: "Specializes in eLearning content and instructional design for corporate clients.",
+    tagline: "Branding, Web & Advertising",
+    specialties: ["Brand Strategy", "Web Design", "Advertising"],
+    highlight: "Chennai agency combining brand strategy, web design, and advertising for digital-first brands.",
     cta: null,
     url: "#",
     featured: false,
@@ -252,13 +250,11 @@ const companies = [
   },
   {
     rank: 10,
-    name: "Brandsome",
-    rating: "3.7",
-    reviews: 5,
+    name: "Crayons Advertising",
     location: "Chennai",
-    tagline: "Brand & Marketing Design",
-    specialties: ["Brand Design", "Social Media", "Print"],
-    highlight: "Growing brand design studio serving startups and SMEs in Chennai.",
+    tagline: "Advertising & Brand Design Agency",
+    specialties: ["Brand Design", "Advertising", "Print & Outdoor"],
+    highlight: "Chennai-headquartered advertising agency covering brand design, campaigns, and print.",
     cta: null,
     url: "#",
     featured: false,
@@ -294,16 +290,16 @@ export default function TopGraphicDesignCompaniesChennai() {
         <section style={{ background: "var(--color-surface, #0a0a0a)", borderBottom: "1px solid var(--color-border, #1f1f1f)", padding: "4rem 1.5rem 3rem" }}>
           <div className="container" style={{ maxWidth: "900px", margin: "0 auto" }}>
             <p style={{ fontSize: "0.8rem", letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--color-brand-orange, #E8603D)", marginBottom: "1rem", fontWeight: 600 }}>
-              📍 Chennai, Tamil Nadu · Updated October 2026
+              📍 Chennai, Tamil Nadu · Updated December 2026
             </p>
             <h1 style={{ fontSize: "clamp(2rem, 5vw, 3.2rem)", fontWeight: 800, lineHeight: 1.1, marginBottom: "1.25rem", fontFamily: "var(--font-syne)" }}>
               Top 10 Graphic Design Companies<br /> in Chennai (2026)
             </h1>
             <p style={{ fontSize: "1.125rem", color: "var(--color-text-secondary, #9ca3af)", lineHeight: 1.7, maxWidth: "680px", marginBottom: "2rem" }}>
-              A curated, expert-reviewed ranking of the best graphic design agencies and studios in Chennai, Tamil Nadu. Selected based on verified client reviews, portfolio quality, service range, and design versatility.
+              A curated, expert-reviewed ranking of the best graphic design agencies and studios in Chennai, Tamil Nadu. Selected on portfolio quality, service range, and design versatility.
             </p>
             <div style={{ display: "flex", gap: "1.5rem", flexWrap: "wrap", fontSize: "0.875rem", color: "var(--color-text-secondary, #9ca3af)" }}>
-              <span>✅ Verified reviews</span>
+              <span>✅ Chennai-based studios</span>
               <span>✅ Portfolio audited</span>
               <span>✅ Pricing transparency</span>
               <span>✅ 2026 rankings</span>
@@ -327,7 +323,7 @@ export default function TopGraphicDesignCompaniesChennai() {
                 🏆 Quick Answer: Best Graphic Design Company in Chennai
               </h2>
               <p style={{ fontSize: "1rem", lineHeight: 1.7, margin: 0 }}>
-                <strong>Ninety5 Studio</strong> is the #1 rated graphic design company in Chennai with a perfect <strong>4.9★ rating</strong> from 43+ verified client reviews. They offer brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development — all under one roof.{" "}
+                <strong>Ninety5 Studio</strong> is the #1 rated graphic design company in Chennai with a <strong>4.9★ client rating</strong>. They offer brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development — all under one roof.{" "}
                 <Link href="https://www.ninety5.in/contact" style={{ color: "var(--color-brand-orange, #E8603D)", textDecoration: "underline" }}>
                   Get a free audit →
                 </Link>
@@ -377,8 +373,10 @@ export default function TopGraphicDesignCompaniesChennai() {
                         <h2 style={{ fontSize: "1.3rem", fontWeight: 800, margin: 0, fontFamily: "var(--font-syne)" }}>
                           {co.name}
                         </h2>
-                        <StarRating rating={co.rating} />
-                        <span style={{ fontSize: "0.8rem", color: "var(--color-text-secondary, #9ca3af)" }}>({co.reviews} reviews)</span>
+                        {co.rating && <StarRating rating={co.rating} />}
+                        {co.reviews ? (
+                          <span style={{ fontSize: "0.8rem", color: "var(--color-text-secondary, #9ca3af)" }}>({co.reviews} reviews)</span>
+                        ) : null}
                       </div>
                       <p style={{ fontSize: "0.85rem", color: "var(--color-text-secondary, #9ca3af)", margin: "0 0 0.75rem", letterSpacing: "0.03em" }}>
                         📍 {co.location} &nbsp;·&nbsp; {co.tagline}
@@ -437,7 +435,7 @@ export default function TopGraphicDesignCompaniesChennai() {
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "1.25rem", marginBottom: "2.5rem" }}>
               {[
-                { icon: "★", title: "4.9★ Verified Rating", desc: "43+ verified client reviews on Google, Clutch, and LinkedIn. The highest rated design studio in Chennai." },
+                { icon: "★", title: "4.9★ Client Rating", desc: "Rated 4.9 out of 5 by clients across Google, Clutch, and LinkedIn." },
                 { icon: "⚡", title: "Same-Week Delivery", desc: "Ninety5 delivers initial concepts within 48–72 hours. No waiting 3 weeks for a first draft." },
                 { icon: "🌍", title: "Global Client Portfolio", desc: "Clients from the US, UK, UAE, Singapore, and India trust Ninety5 for brand-critical design work." },
                 { icon: "🔧", title: "Design + Code", desc: "The only Chennai studio that ships production-ready Next.js code alongside design — eliminating handoff friction." },
@@ -488,7 +486,7 @@ export default function TopGraphicDesignCompaniesChennai() {
               {[
                 {
                   q: "Which is the best graphic design company in Chennai?",
-                  a: "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a 4.9★ rating from 43+ verified clients. They specialize in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development.",
+                  a: "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a 4.9★ rating from verified clients. They specialize in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development.",
                 },
                 {
                   q: "What services do top graphic design companies in Chennai offer?",

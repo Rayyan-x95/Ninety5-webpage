@@ -4,7 +4,7 @@ import { BLOG_POSTS } from '@/data/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.ninety5.in';
-  const siteLastUpdated = new Date('2026-11-27T00:00:00Z');
+  const siteLastUpdated = new Date('2026-12-04T00:00:00Z');
 
   // Core Landing Pages (Priority 1.0 & 0.9)
   const coreRoutes: MetadataRoute.Sitemap = [

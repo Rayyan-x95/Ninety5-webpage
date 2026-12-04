@@ -2,7 +2,7 @@ import ServicePageTemplate, { ServicePageData } from "../ServicePageTemplate";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "UX Research, Usability Auditing & User Testing Agency",
+  title: "UX Research, Usability Audits & User Testing",
   description:
     "Replacing subjective assumptions with empirical user validation data via qualitative user interviews, heuristic usability teardowns, and conversion audits.",
   alternates: {

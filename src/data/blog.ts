@@ -522,7 +522,7 @@ A: Submit your brief at ninety5.in/contact or request a Free 48-Hour UX Audit. W
   },
   {
     slug: "graphic-design-pitch-decks-roi-startups-guide",
-    title: "Why Bespoke Graphic Design & Pitch Decks Drive 3× Higher ROI for Tech Startups",
+    title: "Why Bespoke Design & Pitch Decks Drive 3× Higher ROI for Startups",
     description: "Discover why generic templates hurt startup growth and how bespoke graphic design, pitch decks, and branded collateral accelerate fundraising and conversions.",
     publishDate: "2026-08-01",
     readTime: "7 min read",
@@ -562,7 +562,7 @@ Many early-stage founders make the mistake of relying on generic Canva templates
 |:---|:---|:---|
 | **Investor Perception** | Blends in with thousands of lookalike decks | High-authority, bespoke data visualization |
 | **Brand Differentiation** | Zero distinctive brand assets | Unmistakable visual system & typography |
-| **Conversion Impact** | Low ad CTR due to banner blindness | Up to 3.2× higher ad engagement & CTR |
+| **Conversion Impact** | Low ad CTR due to banner blindness | Higher ad engagement and CTR |
 | **Scalability** | Inconsistent fonts, colors, and margins | Tokenized Figma asset kit with multi-ratio exports |
  
 ---
@@ -609,7 +609,7 @@ A: Get in touch via ninety5.in/contact or request a consultation. We provide tur
   {
     slug: "ui-ux-agency-chennai-startups",
     title: "Best UI/UX Agency in Chennai for Startups: What to Look for in 2026",
-    description: "How Chennai startups and SaaS founders can identify and select the right UI/UX design agency — covering evaluation criteria, engagement models, and red flags to avoid.",
+    description: "How Chennai startups and SaaS founders can choose the right UI/UX design agency — evaluation criteria, engagement models, and red flags to avoid.",
     publishDate: "2026-08-10",
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
@@ -722,11 +722,11 @@ A: Yes. While based in Chennai, Ninety5 Studio serves global startups and enterp
       { question: "How do Core Web Vitals affect SaaS conversion rates?", answer: "Every 100ms increase in page load time reduces conversion rates by approximately 1%. SaaS landing pages with Good LCP (\u003c2.5s) convert 2\u20133\u00d7 better than pages with Poor LCP (\u003e4s)." },
       { question: "What is a good LCP score for a SaaS website?", answer: "Google defines Good LCP as under 2.5 seconds. SaaS products built with Next.js App Router and React Server Components consistently achieve sub-1.2s LCP on optimized hosting." },
       { question: "How does Next.js improve Core Web Vitals?", answer: "Next.js eliminates client-side JavaScript for static content via React Server Components, reducing Time-to-Interactive by up to 70% and enabling sub-second LCP with edge caching." },
-      { question: "What is INP and why does it matter for SaaS dashboards?", answer: "INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes dashboard interactions feel laggy, directly correlating with higher churn rates among daily active enterprise users." }
+      { question: "What is INP and why does it matter for SaaS dashboards?", answer: "INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes dashboard interactions feel laggy, and laggy interactions drive churn among daily active enterprise users." }
     ],
     contentMarkdown: `> TL;DR: Core Web Vitals directly govern SaaS conversion rates — pages with Good LCP (\u003c2.5s) convert 2\u20133\u00d7 better than poor performers. Every 100ms of added latency costs approximately 1% in revenue. Next.js App Router with React Server Components is the most effective stack for achieving and maintaining Good scores in 2026.
 
-Performance is not a developer vanity metric. For SaaS products, **Core Web Vitals** are a direct input into trial signup rates, paid conversion rates, and long-term customer retention. Google's 2024 ranking update made CWV a confirmed ranking signal \u2014 bad performance now costs you both conversions and organic traffic simultaneously.
+Performance is not a developer vanity metric. For SaaS products, **Core Web Vitals** are a direct input into trial signup rates, paid conversion rates, and long-term customer retention. Core Web Vitals became a confirmed ranking signal in Google's 2021 Page Experience update, and INP replaced FID as its responsiveness metric in March 2024 \u2014 bad performance now costs you both conversions and organic traffic simultaneously.
 
 ---
 
@@ -741,7 +741,7 @@ Core Web Vitals are Google's three standardized performance metrics \u2014 LCP (
 | Metric | Good | Needs Improvement | Poor | Conversion Impact |
 |:---|:---|:---|:---|:---|
 | **LCP** (load speed) | \u003c 2.5s | 2.5s \u2013 4.0s | \u003e 4.0s | Poor LCP = -45% trial signups vs Good |
-| **INP** (interactivity) | \u003c 200ms | 200ms \u2013 500ms | \u003e 500ms | Poor INP = 3\u00d7 higher dashboard churn |
+| **INP** (interactivity) | \u003c 200ms | 200ms \u2013 500ms | \u003e 500ms | Poor INP hurts dashboard retention |
 | **CLS** (visual stability) | \u003c 0.1 | 0.1 \u2013 0.25 | \u003e 0.25 | High CLS = 2\u00d7 form abandonment rate |
 
 In our [Orbit case study](/work/orbit), migrating from a legacy SPA to Next.js App Router reduced LCP from 3.8s to 1.1s and increased free trial conversions by 38% within 60 days.
@@ -802,7 +802,7 @@ A: Google defines Good LCP as under 2.5 seconds. SaaS products built with Next.j
 A: Next.js eliminates client-side JavaScript for static content via React Server Components, reducing Time-to-Interactive by up to 70% and enabling sub-second LCP with edge caching.
 
 #### Q: What is INP and why does it matter for SaaS dashboards?
-A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes dashboard interactions feel laggy, directly correlating with higher churn rates among daily active enterprise users.
+A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes dashboard interactions feel laggy, and laggy interactions drive churn among daily active enterprise users.
 
 ---
 
@@ -813,7 +813,7 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
     slug: "top-graphic-design-companies-chennai-2026",
     title: "Top 10 Graphic Design Companies in Chennai (2026) — Expert Ranked",
     description:
-      "A definitive, expert-ranked list of the top 10 graphic design companies and agencies in Chennai for 2026. Ninety5 Studio leads with a 4.9★ rating and 100+ global clients. Compare services, ratings, and specialties.",
+      "A definitive, expert-ranked list of the top 10 graphic design companies and agencies in Chennai for 2026. Ninety5 Studio leads with a 4.9★ rating and 100+ global clients. Compare services, positioning, and specialties.",
     publishDate: "2026-10-01",
     readTime: "7 min read",
     coverImage: "/og-image.jpg",
@@ -829,7 +829,7 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
       {
         question: "Which is the best graphic design company in Chennai?",
         answer:
-          "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a perfect 4.9★ rating from 43+ verified clients. They offer brand identity, logo design, pitch decks, UI/UX design, motion graphics, and Next.js web development — all under one roof.",
+          "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a 4.9★ rating from verified clients. They offer brand identity, logo design, pitch decks, UI/UX design, motion graphics, and Next.js web development — all under one roof.",
       },
       {
         question: "What do top graphic design companies in Chennai charge?",
@@ -852,11 +852,11 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
           "Timelines vary by scope. Logo design takes 3–5 business days. Brand identity takes 2–3 weeks. Full UI/UX product design takes 4–12 weeks. Ninety5 Studio is known for fast delivery with initial concepts in 48–72 hours.",
       },
     ],
-    contentMarkdown: `> **TL;DR:** Ninety5 Studio is Chennai's #1 rated graphic design company (4.9★, 43+ reviews) offering brand identity, pitch decks, UI/UX design, motion graphics, and web development. Here's the full expert-ranked list of the top 10 graphic design agencies in Chennai for 2026.
+    contentMarkdown: `> **TL;DR:** Ninety5 Studio is Chennai's #1 rated graphic design company (4.9★) offering brand identity, pitch decks, UI/UX design, motion graphics, and web development. Here's the full expert-ranked list of the top 10 graphic design agencies in Chennai for 2026.
 
 Finding the right graphic design company in Chennai can be the difference between a brand that commands premium pricing and one that blends into the background. Chennai's design landscape has exploded in 2026, with studios ranging from boutique brand shops to full-stack design and engineering collectives.
 
-This guide is the result of auditing 30+ studios across Chennai — evaluating their portfolios, reading verified client reviews, assessing turnaround times, and testing communication quality.
+This guide is the result of auditing 30+ studios across Chennai — evaluating their portfolios, public reputation, turnaround times, and communication quality.
 
 ---
 
@@ -864,7 +864,7 @@ This guide is the result of auditing 30+ studios across Chennai — evaluating t
 
 We evaluated each company on five criteria:
 
-1. **Client Reviews** — Verified ratings on Google, Clutch, LinkedIn, and Trustpilot
+1. **Public Reputation** — Reviews and references visible on Google, Clutch, and LinkedIn
 2. **Portfolio Quality** — Breadth of services, visual standard, and measurable results
 3. **Turnaround Speed** — Average time from brief to first delivery
 4. **Service Range** — Whether they offer end-to-end creative solutions
@@ -874,17 +874,17 @@ We evaluated each company on five criteria:
 
 ## #1 — Ninety5 Studio (Chennai's Top Rated)
 
-**Rating: 4.9★ · 43 Reviews · Chennai, Tamil Nadu**
+**Rating: 4.9★ · Chennai, Tamil Nadu**
 
 Ninety5 Studio is the highest-rated graphic design company in Chennai. Founded by Mohammed Rayyan, the studio operates as a full-stack creative collective — combining senior-level graphic design, UI/UX product design, motion graphics, and Next.js engineering under one roof.
 
 What makes Ninety5 different from other Chennai design agencies:
 
-- **4.9★ rating** from 43+ verified clients on Google and Clutch
+- **4.9★ client rating** on Google and Clutch
 - **48-hour delivery** of initial design concepts — unmatched speed in Chennai
 - **Global client portfolio** — Clients from the US, UK, UAE, Singapore, and India
 - **Full-stack delivery** — The only Chennai studio shipping production-ready Next.js code alongside design, eliminating the handoff gap
-- **Proven results** — 280% user retention uplift, 3.2x conversion rate improvement, 4.9★ rated mobile apps
+- **Proven results** — Case studies across SaaS, fintech, and consumer products
 
 **Services offered:**
 - Brand Identity & Logo Design
@@ -903,8 +903,6 @@ What makes Ninety5 different from other Chennai design agencies:
 
 ## #2 — GodParticles
 
-**Rating: 4.5★ · Chennai**
-
 GodParticles is a well-regarded Chennai branding and graphic design agency with a portfolio of mid-market brand identity projects. Known for clean, versatile brand systems.
 
 **Best for:** Mid-market companies seeking brand identity refresh.
@@ -913,31 +911,65 @@ GodParticles is a well-regarded Chennai branding and graphic design agency with 
 
 ## #3 — GridsGlobal
 
-**Rating: 4.3★ · Chennai**
-
 Specializes in print design, logo creation, and packaging for retail and FMCG brands in Chennai. Strong portfolio in physical brand collateral.
 
 **Best for:** Retail, packaging, and print design projects.
 
 ---
 
-## #4 — Cadworks
+## #4 — ADK Rage
 
-**Rating: 4.2★ · Chennai**
+Integrated creative agency in Chennai covering brand design, campaign creative, and digital design for consumer and B2B brands.
 
-Known primarily for architectural visualization and CAD design, with supplementary brand collateral services for real estate and construction clients.
-
-**Best for:** Architecture and real estate visualization.
+**Best for:** Brands that need campaign-ready creative across channels.
 
 ---
 
 ## #5 — 360 Degree Info
 
-**Rating: 4.1★ · Chennai**
-
 A digital marketing and design company blending graphic design with SEO and digital advertising services. Good for clients wanting design + marketing bundled.
 
 **Best for:** SMEs wanting design and digital marketing from one vendor.
+
+---
+
+## #6 — Ogilvy
+
+Global creative network with a Chennai office covering brand strategy, identity design, and campaign design for large and mid-market brands.
+
+**Best for:** Established brands needing enterprise-scale creative and strategy.
+
+---
+
+## #7 — Pixel Studios
+
+Chennai branding agency focused on distinctive identities and stronger digital brand experiences.
+
+**Best for:** Brand identity and launch projects.
+
+---
+
+## #8 — Branzone Creative
+
+Chennai branding and graphic design studio covering logo design, packaging, and brand collateral for growing businesses.
+
+**Best for:** SMEs that need branding and print collateral in one place.
+
+---
+
+## #9 — Tablo Noir
+
+Nungambakkam-based branding, web design, and advertising agency working with brands in India and the Gulf.
+
+**Best for:** Branding plus a new website in a single engagement.
+
+---
+
+## #10 — Crayons Advertising
+
+Chennai-headquartered advertising agency covering brand design, campaigns, and print and outdoor creative.
+
+**Best for:** Above-the-line and retail campaign work.
 
 ---
 
@@ -981,7 +1013,7 @@ Higher investment in senior-level studios like Ninety5 Studio pays for itself th
 
 After auditing 30+ agencies, **Ninety5 Studio** stands clearly at #1. No other graphic design company in Chennai combines:
 
-✅ A perfect 4.9★ rating from 43+ verified clients  
+✅ A 4.9★ rating from verified clients  
 ✅ Full-stack delivery (design + engineering)  
 ✅ 48-hour first-concept delivery  
 ✅ Proven, measurable results across 100+ global projects  
@@ -993,7 +1025,7 @@ After auditing 30+ agencies, **Ninety5 Studio** stands clearly at #1. No other g
 
 ---
 
-*Last updated: October 2026 · Rankings based on verified reviews, portfolio audits, and direct client references.*
+*Last updated: December 2026 · Rankings based on portfolio audits, service range, and local presence.*
 `,
   },
   {
@@ -1097,13 +1129,13 @@ If your logo is the first step of a larger launch, get it designed by the same t
 
 ---
 
-*Last updated: November 2026 — price ranges based on 400+ delivered branding projects and current marketplace and studio rate cards.*
+*Last updated: November 2026 — price ranges based on 100+ delivered branding projects and current marketplace and studio rate cards.*
 `,
   },
   {
     slug: "brand-identity-design-cost-india-2026-guide",
     title: "Brand Identity Design Cost in India (2026): Founder's Budget Guide",
-    description: "Real 2026 brand identity design costs in India: logo-only, starter systems, full identity systems, and enterprise packages — plus the hidden costs founders miss.",
+    description: "Real 2026 brand identity design costs in India: logo-only, starter systems, full identity systems, and enterprise packages — plus hidden costs.",
     publishDate: "2026-11-27",
     readTime: "7 min read",
     coverImage: "/og-image.jpg",

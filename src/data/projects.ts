@@ -64,7 +64,7 @@ export const PROJECTS: Project[] = [
     id: "titan",
     category: "Life OS & Productivity PWA",
     title: "Titan — Offline-First Life OS & Productivity PWA",
-    description: "In-house Progressive Web App (PWA) designed as a comprehensive Life OS — integrating routine trackers, goal milestones, deep work timers, and personal asset management.",
+    description: "In-house PWA built as a Life OS — routine trackers, goal milestones, deep work timers, and personal asset management.",
     longDescription: "Titan is Ninety5's flagship Life OS Progressive Web Application (PWA). Engineered for peak personal productivity and executive cognitive clarity, Titan unifies habit tracking, priority matrix workflows, time blocking, and personal asset management into a brutalist, distraction-free desktop and mobile interface. With full offline PWA service workers, instant IndexedDB synchronization, and sub-100ms response times, Titan provides a reliable daily command center.",
     metric: "100%",
     metricLabel: "Offline PWA Capable",

@@ -4,7 +4,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Graphic Design & Pitch Deck Agency",
   description:
-    "Bold, aggressive, statement-making graphic design studio. High-converting investor pitch decks, marketing collateral kits, packaging design, and 3D brand visuals for ambitious tech startups.",
+    "Bold, statement-making graphic design: investor pitch decks, marketing collateral, packaging, and 3D brand visuals for tech startups.",
   alternates: {
     canonical: "https://www.ninety5.in/services/graphic-design",
   },
@@ -45,7 +45,7 @@ const DATA: ServicePageData = {
   processDetails: "We start by analyzing your brand positioning, target demographics, and fundraising stage. We explore moodboards and typographic treatments, then move rapidly into producing key visuals, pitch decks, and marketing assets. Weekly review rounds ensure rapid iteration with zero communication lag.",
   deliverablesDetails: "You receive organized, production-ready vector assets (SVG, AI, EPS), print-ready files (CMYK with bleed marks and spot colors), and editable templates in Figma and Canva for your internal growth team.",
   timelineDetails: "Typical graphic design and pitch deck engagements range from 1 to 3 weeks, with express turnaround options available for active fundraising rounds.",
-  outcomesDetails: "Clients achieve up to 3.2× higher ad engagement rates, significant investor response increases on pitch decks, and an unmistakable visual market presence.",
+  outcomesDetails: "Clients report higher ad engagement rates, stronger investor response on pitch decks, and an unmistakable visual market presence.",
   caseStudyIds: ["ujrat", "titan", "forge"],
   relatedPosts: [
     {

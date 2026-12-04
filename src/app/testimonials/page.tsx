@@ -3,11 +3,12 @@ import Footer from "@/components/layout/Footer";
 import styles from "./page.module.css";
 
 import { Metadata } from "next";
+import { SITE_STATS } from "@/data/stats";
 
 export const metadata: Metadata = {
-  title: "Client Testimonials & Case Reviews — UI/UX & Next.js Results",
+  title: "Client Testimonials & Reviews",
   description:
-    "Read real reviews and client feedback from venture-backed tech founders, CTOs, and product leaders who partnered with Ninety5 Studio for product design and engineering.",
+    "Reviews from founders, CTOs, and product leaders who partnered with Ninety5 Studio for product design and engineering.",
   alternates: {
     canonical: "https://www.ninety5.in/testimonials",
   },
@@ -64,10 +65,10 @@ const testimonialsSchema = {
 };
 
 const STATS = [
-  { num: "100", suffix: "+", label: "Satisfied Clients" },
-  { num: "400", suffix: "+", label: "Projects Delivered" },
-  { num: "4.9", suffix: "/5", label: "Average Rating" },
-  { num: "98", suffix: "%", label: "Repeat Engagement" },
+  { num: SITE_STATS.satisfiedClients, suffix: "+", label: "Satisfied Clients" },
+  { num: SITE_STATS.projectsDelivered, suffix: "+", label: "Projects Delivered" },
+  { num: SITE_STATS.averageRating, suffix: "/5", label: "Average Rating" },
+  { num: SITE_STATS.clientSatisfaction, suffix: "%", label: "Client Satisfaction" },
 ];
 
 const TESTIMONIALS = [

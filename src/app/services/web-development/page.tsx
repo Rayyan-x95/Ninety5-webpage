@@ -2,7 +2,7 @@ import ServicePageTemplate, { ServicePageData } from "../ServicePageTemplate";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Next.js Web Development & Full-Stack Frontend Agency",
+  title: "Next.js Web Development & Full-Stack Engineering",
   description:
     "Engineering blazing-fast, sub-second Next.js web applications, React Server Components, and Technical SEO architectures for high-growth tech startups.",
   alternates: {

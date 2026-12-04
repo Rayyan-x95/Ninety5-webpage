@@ -1,12 +1,13 @@
 "use client";
 
 import { useReveal } from "@/hooks/useReveal";
+import { SITE_STATS } from "@/data/stats";
 import styles from "./StatsBar.module.css";
 
 const STATS = [
-  { value: "100", suffix: "+", label: "Projects Delivered" },
-  { value: "98",  suffix: "%", label: "Client Satisfaction" },
-  { value: "4.9", suffix: "★", label: "Average Rating" },
+  { value: SITE_STATS.projectsDelivered, suffix: "+", label: "Projects Delivered" },
+  { value: SITE_STATS.clientSatisfaction,  suffix: "%", label: "Client Satisfaction" },
+  { value: SITE_STATS.averageRating, suffix: "★", label: "Average Rating" },
   { value: "3",   suffix: "×", label: "Avg. ROI Increase" },
 ];
 

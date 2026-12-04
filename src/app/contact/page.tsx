@@ -6,7 +6,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Hire a UI/UX & Web Engineering Studio in Chennai",
   description:
-    "Partner with Ninety5 Studio for aggressive graphic design, B2B SaaS product design, pitch decks, and Next.js web development. Get a project quote within 24 hours.",
+    "Partner with Ninety5 Studio for graphic design, B2B SaaS product design, pitch decks, and Next.js builds. Get a project quote within 24 hours.",
   alternates: {
     canonical: "https://www.ninety5.in/contact",
   },

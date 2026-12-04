@@ -4,7 +4,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Branded Content Creation & Social Design Retainers",
   description:
-    "Turnkey branded content engine for tech startups and executives: high-density LinkedIn slide carousels, custom newsletter design, and viral visual data storytelling.",
+    "Turnkey branded content for tech startups and executives: LinkedIn carousels, newsletter design, and visual data storytelling.",
   alternates: {
     canonical: "https://www.ninety5.in/services/branded-content",
   },

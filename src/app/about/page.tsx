@@ -5,9 +5,9 @@ import styles from "./page.module.css";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Ninety5 Studio — UI/UX & Next.js Engineering, Chennai",
+  title: "About Ninety5 — Chennai Design Studio",
   description:
-    "Ninety5 is a brutalist design and engineering collective founded by M Mohammed Rayyan in Chennai. We design high-converting SaaS products, pitch decks, and digital experiences.",
+    "Ninety5 is a brutalist design and engineering collective in Chennai. We build high-converting SaaS products, pitch decks, and digital experiences.",
   alternates: {
     canonical: "https://www.ninety5.in/about",
   },
@@ -145,7 +145,7 @@ export default function AboutPage() {
                 >
                   Mohammed Rayyan
                 </a>{" "}
-                in 2023, Ninety5 has delivered 400+ designs to over 100+ clients globally. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
+                in 2023, Ninety5 has delivered 400+ designs to over 100 clients globally. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
               </p>
             </div>
           </div>

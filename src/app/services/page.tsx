@@ -6,9 +6,9 @@ import AuditBanner from "@/components/sections/AuditBanner";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Full-Stack Design, Pitch Decks & Web Engineering Services",
+  title: "Design, Pitch Decks & Web Engineering",
   description:
-    "Explore Ninety5 Studio's comprehensive capabilities: Graphic Design & Investor Pitch Decks, UI/UX Product Design, Video Editing, Design Systems, and Next.js Web Development.",
+    "Graphic design and investor pitch decks, UI/UX product design, video editing, design systems, and Next.js web development.",
   alternates: {
     canonical: "https://www.ninety5.in/services",
   },

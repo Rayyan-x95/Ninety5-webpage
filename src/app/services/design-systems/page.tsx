@@ -2,7 +2,7 @@ import ServicePageTemplate, { ServicePageData } from "../ServicePageTemplate";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Design Systems Architecture & Tokenized UI Engineering",
+  title: "Design Systems & Tokenized UI Engineering",
   description:
     "Engineering unified UI component libraries, Figma variable tokens, and Storybook React design systems that scale your SaaS product teams without design debt.",
   alternates: {

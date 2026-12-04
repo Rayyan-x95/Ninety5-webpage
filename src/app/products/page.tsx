@@ -5,14 +5,14 @@ import Footer from "@/components/layout/Footer";
 import styles from "./products.module.css";
 
 export const metadata: Metadata = {
-  title: "Products of Ninety5 — In-House Digital Products & SaaS Tools",
+  title: "In-House SaaS Products & Tools",
   description:
-    "Explore in-house digital products, SaaS tools, and open-source engines built by Ninety5 Studio — including Ujrat (freelance invoicing) and Titan (performance canvas).",
+    "In-house digital products and SaaS tools built by Ninety5 Studio, including Ujrat (freelance invoicing) and Titan (offline-first productivity PWA).",
   alternates: {
     canonical: "https://www.ninety5.in/products",
   },
   openGraph: {
-    title: "Products of Ninety5 — In-House Digital Products & SaaS Tools",
+    title: "In-House SaaS Products & Tools",
     description:
       "Explore in-house digital products, SaaS tools, and open-source engines built by Ninety5 Studio — including Ujrat and Titan.",
     url: "https://www.ninety5.in/products",

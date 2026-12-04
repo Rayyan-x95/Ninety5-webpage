@@ -6,7 +6,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Product Design, UI/UX & Web Development FAQ",
   description:
-    "Everything you need to know about Ninety5 Studio: UI/UX product design, investor pitch decks, tech stacks (Next.js/React Native), project pricing, and delivery timelines.",
+    "Everything about working with Ninety5 Studio: UI/UX design, pitch decks, tech stacks, project pricing, and delivery timelines.",
   alternates: {
     canonical: "https://www.ninety5.in/faq",
   },

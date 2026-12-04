@@ -26,17 +26,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${project.title} — Case Study`,
+    title: `${project.title.split(" — ")[0]} — ${project.category} Case Study`,
     description: project.description,
     openGraph: {
-      title: `${project.title} — Ninety5 Case Study`,
+      title: `${project.title.split(" — ")[0]} — Ninety5 Case Study`,
       description: project.description,
       type: "article",
       url: `https://www.ninety5.in/work/${project.id}`,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.title} — Case Study`,
+      title: `${project.title.split(" — ")[0]} — ${project.category} Case Study`,
       description: project.description,
     },
     alternates: {
