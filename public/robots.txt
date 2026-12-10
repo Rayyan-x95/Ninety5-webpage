@@ -56,3 +56,6 @@ Disallow: /api/
 Disallow: /tmp/
 
 Sitemap: https://www.ninety5.in/sitemap.xml
+Sitemap: https://www.ninety5.in/sitemap-index.xml
+Sitemap: https://ujrat.ninety5.in/sitemap.xml
+Sitemap: https://rayyan.ninety5.in/sitemap.xml

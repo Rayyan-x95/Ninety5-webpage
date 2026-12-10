@@ -116,7 +116,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: post.coverImage ? [`${baseUrl}${post.coverImage}`] : undefined,
   }));
 
-  // Subdomain sitemaps are separate (rayyan/ujrat/titan) — not mixed into main sitemap
+  // Subdomain sitemaps (ujrat.ninety5.in, rayyan.ninety5.in) are referenced in public/sitemap-index.xml and public/robots.txt — not mixed into this single-host urlset
 
   return [
     ...coreRoutes,
