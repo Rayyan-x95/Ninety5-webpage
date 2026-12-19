@@ -46,6 +46,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      // Primary conversion landing page — free 48h audit funnel
+      url: `${baseUrl}/audit`,
+      lastModified: siteLastUpdated,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/blog`,
       lastModified: siteLastUpdated,
       changeFrequency: 'monthly',
