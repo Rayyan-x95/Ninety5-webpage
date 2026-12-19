@@ -5,10 +5,10 @@ import { SITE_STATS } from "@/data/stats";
 import styles from "./StatsBar.module.css";
 
 const STATS = [
-  { value: SITE_STATS.projectsDelivered, suffix: "+", label: "Projects Delivered" },
-  { value: SITE_STATS.clientSatisfaction,  suffix: "%", label: "Client Satisfaction" },
-  { value: SITE_STATS.averageRating, suffix: "★", label: "Average Rating" },
-  { value: "3",   suffix: "×", label: "Avg. ROI Increase" },
+  { value: SITE_STATS.auditTurnaround, suffix: "", label: "Free Audit Turnaround" },
+  { value: SITE_STATS.responseTime, suffix: "", label: "Response Time" },
+  { value: SITE_STATS.openSourceProducts, suffix: "", label: "Open-Source Products" },
+  { value: SITE_STATS.fabricatedReviews, suffix: "", label: "Fabricated Reviews" },
 ];
 
 export default function StatsBar() {

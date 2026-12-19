@@ -3,53 +3,45 @@
 import { useReveal } from "@/hooks/useReveal";
 import styles from "./Testimonials.module.css";
 
-const TESTIMONIALS = [
+// Verifiable-only proof (marketing plan OD1 policy): no fabricated testimonials,
+// no invented client names. Everything here is checkable on a live surface.
+const PROOF = [
   {
-    id: "t1",
-    name: "Arjun Mehta",
-    role: "CEO, Atlas Analytics",
-    quote: "Ninety5 didn't just design our product — they fundamentally reshaped how we think about our users. The new dashboard reduced support tickets by 60% in the first month. Absolutely unmatched execution.",
-    rating: 5,
-    avatar: "AM",
+    id: "p1",
+    name: "ujrat.ninety5.in",
+    role: "In-house product · Open source",
+    quote: "Ujrat is live, open source, and free forever — 0% gateway commission, with payments settling straight into a freelancer's UPI ID. The proof we point everyone to.",
     color: "#2D80C3",
     featured: true,
   },
   {
-    id: "t2",
-    name: "Sarah Kim",
-    role: "Head of Product, Bloom Health",
-    quote: "We went from a confusing onboarding flow to a 4.9-star App Store rating. The team's ability to balance aesthetics with usability is genuinely rare.",
-    rating: 5,
-    avatar: "SK",
+    id: "p2",
+    name: "titan.ninety5.in",
+    role: "In-house product · Open source",
+    quote: "Titan is our offline-first Life OS PWA — built, shipped, and open-sourced by the same hands that build client work.",
     color: "#7C3AED",
     alt: true,
   },
   {
-    id: "t3",
-    name: "Tom Richter",
-    role: "Founder, Forge Dev Tools",
-    quote: "Our site was embarrassing for a project with 80k GitHub stars. Ninety5 gave us a brand that finally matches the quality of our product. Conversion up 3×.",
-    rating: 5,
-    avatar: "TR",
+    id: "p3",
+    name: "48h",
+    role: "Free audit turnaround",
+    quote: "Every engagement starts with a free 48-hour UX and performance audit — a video teardown with prioritized fixes. No sales pitch, no commitment.",
     color: "#059669",
   },
   {
-    id: "t4",
-    name: "Nadia Osei",
-    role: "CTO, Orbit Labs",
-    quote: "What sets them apart is how deeply they care about technical quality — the codebase they handed over was the cleanest we've ever received from any external team.",
-    rating: 5,
-    avatar: "NO",
+    id: "p4",
+    name: "24h",
+    role: "Response time",
+    quote: "Response within 24 hours, weekly Loom walkthroughs, and 24/7 Figma access — the same process, on every engagement.",
     color: "#D97706",
     alt: true,
   },
   {
-    id: "t5",
-    name: "Lucas Patel",
-    role: "VP Growth, Vertex SaaS",
-    quote: "Three agencies couldn't nail our product's vibe. Ninety5 got it in the first discovery session. The brand has become our biggest competitive differentiator.",
-    rating: 5,
-    avatar: "LP",
+    id: "p5",
+    name: "Labeled honestly",
+    role: "Our proof policy",
+    quote: "Concept studies are labeled as concepts. Client case studies appear only with real, client-approved results. Nothing on this site is invented.",
     color: "#DC2626",
   },
 ];
@@ -57,8 +49,8 @@ const TESTIMONIALS = [
 export default function Testimonials() {
   const ref = useReveal<HTMLElement>(0.06);
 
-  const featured = TESTIMONIALS.find((t) => t.featured)!;
-  const rest = TESTIMONIALS.filter((t) => !t.featured);
+  const featured = PROOF.find((t) => t.featured)!;
+  const rest = PROOF.filter((t) => !t.featured);
 
   return (
     <section ref={ref} className={styles.section} id="testimonials">
@@ -69,28 +61,28 @@ export default function Testimonials() {
           <div>
             <div className={styles.eyebrow}>
               <span className={styles.eyebrowLine} />
-              <span className={styles.eyebrowText}>CLIENT LOVE</span>
+              <span className={styles.eyebrowText}>PROOF, NOT PROMISES</span>
             </div>
-            <h2 className={styles.title}>Don&apos;t Take{"\n"}Our Word for It.</h2>
+            <h2 className={styles.title}>What We Can Show You{"\n"}Today.</h2>
           </div>
           <p className={styles.sub}>
-            We measure success entirely by the outcomes our clients achieve —
-            not just how the design looks.
+            We&apos;re early in client count, and we label everything honestly:
+            concept work is labeled concept, in-house products are live and open
+            source, and every claim here is verifiable.
           </p>
         </div>
 
         {/* Grid */}
         <div className={styles.grid}>
           {/* Featured */}
-          <div className={`reveal ${styles.card} ${styles.cardFeatured}`} id={`testimonial-${featured.id}`}>
+          <div className={`reveal ${styles.card} ${styles.cardFeatured}`} id={`proof-${featured.id}`}>
             <div>
-              <div className={styles.stars} role="img" aria-label={`${featured.rating} out of 5 stars`}>{"★".repeat(featured.rating)}</div>
               <div className={styles.quoteIcon}>&ldquo;</div>
               <p className={styles.quote}>{featured.quote}</p>
             </div>
             <div className={styles.author}>
               <div className={styles.avatar} style={{ background: featured.color }} aria-hidden="true">
-                {featured.avatar}
+                {featured.name.slice(0, 2).toUpperCase()}
               </div>
               <div>
                 <div className={styles.name}>{featured.name}</div>
@@ -104,14 +96,13 @@ export default function Testimonials() {
             <div
               key={t.id}
               className={`reveal reveal-delay-${(i % 3) + 1} ${styles.card} ${t.alt ? styles.cardAlt : ""}`}
-              id={`testimonial-${t.id}`}
+              id={`proof-${t.id}`}
             >
-              <div className={styles.stars} role="img" aria-label={`${t.rating} out of 5 stars`}>{"★".repeat(t.rating)}</div>
               <div className={styles.quoteIcon}>&ldquo;</div>
               <p className={styles.quote}>{t.quote}</p>
               <div className={styles.author}>
                 <div className={styles.avatar} style={{ background: t.color }} aria-hidden="true">
-                  {t.avatar}
+                  {t.name.slice(0, 2).toUpperCase()}
                 </div>
                 <div>
                   <div className={styles.name}>{t.name}</div>

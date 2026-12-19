@@ -42,15 +42,15 @@ const aboutSchema = {
 
 const CAPABILITIES = [
   {
-    num: "400+",
-    title: "Designs Delivered",
-    body: "From complex enterprise software to disruptive consumer branding — every pixel deliberate, every interaction purposeful.",
+    num: "2",
+    title: "Open-Source Products",
+    body: "Ujrat and Titan are live, open source, and run in production — every performance claim on this site is one we ship ourselves.",
     alt: false,
   },
   {
-    num: "100+",
-    title: "Global Clients",
-    body: "Operating out of Chennai, with a worldwide client base spanning fintech, SaaS, e-commerce, and more.",
+    num: "48h",
+    title: "Free Design Audit",
+    body: "Every inquiry starts with a free 48-hour UX and performance audit — video teardown, prioritized fixes, no sales pitch.",
     alt: true,
   },
   {
@@ -145,7 +145,7 @@ export default function AboutPage() {
                 >
                   Mohammed Rayyan M
                 </a>{" "}
-                in 2023, Ninety5 has delivered 400+ designs to over 100 clients globally. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
+                in 2023, Ninety5 began shipping design and code as one discipline — and building its own products in the open. We label concept work as concept, and we only publish client results that are real and approved. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
               </p>
             </div>
           </div>

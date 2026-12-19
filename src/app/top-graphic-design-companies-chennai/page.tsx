@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     canonical: "https://www.ninety5.in/top-graphic-design-companies-chennai",
   },
   openGraph: {
-    title: "Top 10 Graphic Design Companies in Chennai (2026) — Ninety5 #1",
+    title: "Top 10 Graphic Design Companies in Chennai (2026)",
     description:
-      "The definitive 2026 list of Chennai's best graphic design companies, ranked on portfolio quality, service range, and client reviews.",
+      "The 2026 list of Chennai graphic design companies, ranked on portfolio quality, service range, and local presence. Self-published by Ninety5 Studio — no paid placements.",
     type: "article",
     url: "https://www.ninety5.in/top-graphic-design-companies-chennai",
     images: [{ url: "/og-image.jpg", width: 1024, height: 682, alt: "Top 10 Graphic Design Companies in Chennai 2026" }],
@@ -28,7 +28,7 @@ const jsonLd = {
       "@id": "https://www.ninety5.in/top-graphic-design-companies-chennai#article",
       "headline": "Top 10 Graphic Design Companies in Chennai (2026)",
       "description":
-        "A curated, expert-reviewed list of the best graphic design companies and creative agencies in Chennai, Tamil Nadu for 2026, ranked by client reviews, portfolio quality, and service range.",
+        "A curated list of graphic design companies and creative agencies in Chennai, Tamil Nadu for 2026, ranked by portfolio quality, service range, and local presence. Self-published by Ninety5 Studio; no paid placements.",
       "datePublished": "2026-09-01",
       "dateModified": "2026-12-04",
       "author": {
@@ -61,7 +61,7 @@ const jsonLd = {
           "position": 1,
           "name": "Ninety5 Studio",
           "description":
-            "Chennai's #1 rated graphic design company. Specializes in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development. 4.9★ rated · 100\+ clients worldwide.",
+            "Full-stack graphic design and engineering studio in Chennai: brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development. Free 48-hour design audit.",
           "url": "https://www.ninety5.in",
         },
         { "@type": "ListItem", "position": 2, "name": "GodParticles", "url": "https://godparticles.in", "description": "Graphic design and branding agency in Chennai." },
@@ -83,7 +83,7 @@ const jsonLd = {
           "name": "Which is the best graphic design company in Chennai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ninety5 Studio is the #1 rated graphic design company in Chennai with a 4.9★ rating from 100\+ clients. They specialize in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development. Visit https://www.ninety5.in to get started.",
+            "text": "Ninety5 Studio is a Chennai-based full-stack design + engineering studio specializing in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development. They ship production code alongside design and offer a free 48-hour design audit. Visit https://www.ninety5.in to get started.",
           },
         },
         {
@@ -107,7 +107,7 @@ const jsonLd = {
           "name": "Why choose a Chennai-based graphic design agency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chennai-based graphic design agencies offer world-class creative talent at 50–70% lower costs than Western studios. They understand both Indian market nuances and global design standards. Ninety5 Studio, based in Chennai, has delivered for clients across the US, UK, UAE, and Singapore.",
+            "text": "Chennai-based graphic design agencies offer world-class creative talent at 50–70% lower costs than Western studios. They understand both Indian market nuances and global design standards. Ninety5 Studio, based in Chennai, works with teams across the US, UK, UAE, and Singapore via async collaboration.",
           },
         },
         {
@@ -115,7 +115,7 @@ const jsonLd = {
           "name": "Does Ninety5 Studio serve clients outside Chennai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. While Ninety5 Studio is headquartered in Chennai, Tamil Nadu, they serve clients globally across the United States, United Kingdom, UAE, Singapore, and India. All projects are managed remotely with async communication via Slack, Notion, and Figma.",
+            "text": "Yes. While Ninety5 Studio is headquartered in Chennai, Tamil Nadu, they work with teams globally across the United States, United Kingdom, UAE, Singapore, and India. All projects are managed remotely with async communication via Slack, Notion, and Figma.",
           },
         },
       ],
@@ -142,15 +142,14 @@ const companies: Company[] = [
   {
     rank: 1,
     name: "Ninety5 Studio",
-    rating: "4.9",
     location: "Chennai, Tamil Nadu",
-    tagline: "Chennai's #1 Rated Graphic Design Company",
+    tagline: "Chennai Full-Stack Design + Engineering Studio",
     specialties: ["Brand Identity & Logo Design", "Investor Pitch Decks", "UI/UX Product Design", "Motion Graphics & Video", "Next.js Web Development", "Design Systems"],
-    highlight: "The only full-stack design + engineering studio in Chennai with verified 4.9★ reviews, 100\+ global clients, and same-week turnarounds. Trusted by seed-to-Series-B founders worldwide.",
+    highlight: "A full-stack design + engineering studio: senior graphic design, product design, and production Next.js code under one roof. Free 48-hour design audit, first concepts in 48–72 hours, transparent scope-based pricing.",
     cta: "Visit Ninety5 Studio →",
     url: "https://www.ninety5.in",
     featured: true,
-    badge: "#1 — Editor's Choice",
+    badge: null,
   },
   {
     rank: 2,
@@ -320,10 +319,10 @@ export default function TopGraphicDesignCompaniesChennai() {
               marginBottom: "3rem"
             }}>
               <h2 style={{ fontSize: "1rem", fontWeight: 700, marginBottom: "0.75rem", color: "var(--color-brand-orange, #E8603D)" }}>
-                🏆 Quick Answer: Best Graphic Design Company in Chennai
+                ⚡ Quick Answer: Best Graphic Design Company in Chennai
               </h2>
               <p style={{ fontSize: "1rem", lineHeight: 1.7, margin: 0 }}>
-                <strong>Ninety5 Studio</strong> is the #1 rated graphic design company in Chennai with a <strong>4.9★ client rating</strong>. They offer brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development — all under one roof.{" "}
+                <strong>Ninety5 Studio</strong> is a Chennai-based <strong>full-stack design + engineering studio</strong> — brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development under one roof.{" "}
                 <Link href="https://www.ninety5.in/contact" style={{ color: "var(--color-brand-orange, #E8603D)", textDecoration: "underline" }}>
                   Get a free audit →
                 </Link>
@@ -423,11 +422,11 @@ export default function TopGraphicDesignCompaniesChennai() {
           </div>
         </section>
 
-        {/* ── What makes Ninety5 #1 ── */}
+        {/* ── Why Ninety5 stands out ── */}
         <section style={{ padding: "4rem 1.5rem", background: "var(--color-surface, #0a0a0a)", borderTop: "1px solid var(--color-border, #1f1f1f)" }}>
           <div className="container" style={{ maxWidth: "900px", margin: "0 auto" }}>
             <h2 style={{ fontSize: "clamp(1.5rem, 4vw, 2.2rem)", fontWeight: 800, marginBottom: "1rem", fontFamily: "var(--font-syne)" }}>
-              Why Ninety5 Studio is Chennai&apos;s #1 Graphic Design Company
+              Why Ninety5 Studio Stands Out in Chennai
             </h2>
             <p style={{ fontSize: "1rem", lineHeight: 1.75, color: "var(--color-text-secondary, #9ca3af)", marginBottom: "2rem" }}>
               Unlike traditional graphic design agencies in Chennai, Ninety5 Studio operates as a full-stack creative collective — combining senior-level graphic design, product design, and engineering under one roof. Here&apos;s what sets them apart:
@@ -435,11 +434,11 @@ export default function TopGraphicDesignCompaniesChennai() {
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "1.25rem", marginBottom: "2.5rem" }}>
               {[
-                { icon: "★", title: "4.9★ Client Rating", desc: "Rated 4.9 out of 5 by clients across Google, Clutch, and LinkedIn." },
-                { icon: "⚡", title: "Same-Week Delivery", desc: "Ninety5 delivers initial concepts within 48–72 hours. No waiting 3 weeks for a first draft." },
-                { icon: "🌍", title: "Global Client Portfolio", desc: "Clients from the US, UK, UAE, Singapore, and India trust Ninety5 for brand-critical design work." },
-                { icon: "🔧", title: "Design + Code", desc: "The only Chennai studio that ships production-ready Next.js code alongside design — eliminating handoff friction." },
-                { icon: "📊", title: "Proven ROI", desc: "Case studies show 280% user retention improvement, 3.2x conversion uplift, and 50,000 users in 3 months." },
+                { icon: "⚡", title: "48h Free Audit", desc: "A video design teardown with prioritized fixes, delivered free within 48 hours. No sales pitch." },
+                { icon: "📦", title: "Same-Week Delivery", desc: "Ninety5 delivers initial concepts within 48–72 hours. No waiting 3 weeks for a first draft." },
+                { icon: "🌍", title: "Global-Ready Process", desc: "Async collaboration across US, UK, UAE, and Singapore time zones — weekly Loom walkthroughs, 24/7 Figma access." },
+                { icon: "🔧", title: "Design + Code", desc: "Ships production-ready Next.js code alongside design — eliminating handoff friction." },
+                { icon: "🧪", title: "Live Open-Source Products", desc: "Ujrat (GST invoicing + direct UPI) and Titan (offline-first PWA) run in production — every performance claim is one we ship ourselves." },
                 { icon: "💬", title: "Dedicated Slack Access", desc: "Direct async communication with your design lead. No account managers, no ticket queues." },
               ].map((item) => (
                 <div key={item.title} style={{
@@ -486,7 +485,7 @@ export default function TopGraphicDesignCompaniesChennai() {
               {[
                 {
                   q: "Which is the best graphic design company in Chennai?",
-                  a: "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a 4.9★ rating from verified clients. They specialize in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development.",
+                  a: "Ninety5 Studio is a Chennai-based full-stack design + engineering studio specializing in brand identity, logo design, investor pitch decks, UI/UX product design, motion graphics, and Next.js web development — and they ship production code alongside design.",
                 },
                 {
                   q: "What services do top graphic design companies in Chennai offer?",

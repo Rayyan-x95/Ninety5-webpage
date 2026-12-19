@@ -7,7 +7,7 @@ import styles from "./HeroSection.module.css";
 const TYPING_LINES = [
   { prefix: "const", keyword: "studio", operator: "=", value: '"Ninety5";' },
   { prefix: "const", keyword: "craft", operator: "=", value: '["Design", "Code", "Ship"];' },
-  { prefix: "const", keyword: "impact", operator: "=", value: "280;" },
+  { prefix: "const", keyword: "audit", operator: "=", value: "48;" },
   { prefix: "//", keyword: "", operator: "", value: "Building what matters." },
 ];
 
@@ -81,19 +81,19 @@ export default function TerminalMockup() {
 
         {/* Terminal stats bar */}
         <div className={styles.termStats}>
-          <div className={styles.termStat} role="group" aria-label="Retention increase: +280%">
-            <span className={styles.termStatVal}>+280%</span>
-            <span className={styles.termStatLabel}>RETENTION</span>
+          <div className={styles.termStat} role="group" aria-label="Free audit turnaround: 48 hours">
+            <span className={styles.termStatVal}>48h</span>
+            <span className={styles.termStatLabel}>AUDIT</span>
           </div>
           <div className={styles.termStatDivider} />
-          <div className={styles.termStat} role="group" aria-label="Average Rating: 4.9 out of 5 stars">
-            <span className={styles.termStatVal}>4.9★</span>
-            <span className={styles.termStatLabel}>RATING</span>
+          <div className={styles.termStat} role="group" aria-label="Response time: 24 hours">
+            <span className={styles.termStatVal}>24h</span>
+            <span className={styles.termStatLabel}>RESPONSE</span>
           </div>
           <div className={styles.termStatDivider} />
-          <div className={styles.termStat} role="group" aria-label="Shipped projects: 100+">
-            <span className={styles.termStatVal}>100+</span>
-            <span className={styles.termStatLabel}>SHIPPED</span>
+          <div className={styles.termStat} role="group" aria-label="Open-source products shipped: 2">
+            <span className={styles.termStatVal}>2</span>
+            <span className={styles.termStatLabel}>OSS BUILDS</span>
           </div>
         </div>
 

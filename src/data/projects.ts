@@ -98,16 +98,16 @@ export const PROJECTS: Project[] = [
   {
     id: "atlas",
     category: "SaaS Platform",
-    title: "Atlas — B2B Analytics Dashboard",
-    description: "End-to-end product design for a data analytics platform serving 200+ enterprise clients.",
-    longDescription: "Atlas is a high-performance analytics engine designed for modern enterprise teams. We were tasked with completely reimagining the data visualization layer to handle massive datasets without compromising on speed or clarity. The result is a brutalist, high-contrast interface that prioritizes actionable insights over vanity metrics.",
-    metric: "+280%",
-    metricLabel: "User retention",
+    title: "Atlas — B2B Analytics Dashboard (Concept Study)",
+    description: "Concept exploration: a brutalist, high-contrast analytics dashboard designed for real-time, multi-dimensional data at enterprise scale.",
+    longDescription: "Atlas is an independent concept study — a specification for what a high-performance analytics engine could look like. We reimagined the data-visualization layer for teams sitting on massive datasets: a brutalist, high-contrast interface that prioritizes actionable insights over vanity metrics, with performance budgets for 1M+ data points. Unshipped spec work, shown as a capability demonstration — not a client engagement.",
+    metric: "1M+",
+    metricLabel: "Data points — spec target",
     color: "#232323",
     accent: "#2D80C3",
     span: "large",
     year: "2024",
-    client: "Atlas Analytics Inc.",
+    client: "Independent Concept Spec",
     role: "Product Design & Frontend Development",
     challenges: [
       "Visualizing multi-dimensional data sets in real-time.",
@@ -120,25 +120,25 @@ export const PROJECTS: Project[] = [
       "Utilized Next.js Server Components for aggressive data fetching optimization."
     ],
     results: [
-      "280% increase in daily active user retention.",
-      "45% reduction in time-to-insight for executive users.",
-      "Successfully handled $1.2B in processed data value in the first quarter."
+      "A documented design language for real-time, multi-dimensional analytics.",
+      "Performance budgets defined: sub-second loads at 1M+ data points via SVG charting and server-driven fetching.",
+      "Tokenized component architecture specified end-to-end, from Figma variables to React components."
     ]
   },
   {
     id: "bloom",
     category: "Mobile App",
-    title: "Bloom — Wellness App",
-    description: "Holistic wellness app with personalised AI coaching. Shipped from 0 to 50k users in 3 months.",
-    longDescription: "Bloom is a wellness platform that leverages AI to provide truly personalized health coaching. Our goal was to create a mobile experience that felt calm yet energetic, breaking away from the typical 'soft' wellness aesthetic with a bold, high-contrast look that demands engagement and consistency.",
-    metric: "4.9 ★",
-    metricLabel: "App Store rating",
+    title: "Bloom — Wellness App (Concept Study)",
+    description: "Concept exploration: a bold, high-contrast wellness app with conversational AI coaching — designed and specified, not shipped.",
+    longDescription: "Bloom is an independent concept study for a wellness platform with AI-powered personalized health coaching. The goal was a mobile experience that feels calm yet energetic, breaking away from the typical 'soft' wellness aesthetic with a bold, high-contrast look that demands engagement and consistency. Unshipped spec work — a design-and-engineering demonstration, not a client engagement.",
+    metric: "60fps",
+    metricLabel: "Habit-animation target (spec)",
     color: "#0A1628",
     accent: "#E8603D",
     span: "small",
     orange: true,
     year: "2023",
-    client: "Bloom Health Labs",
+    client: "Independent Concept Spec",
     role: "App Design & React Native Engineering",
     challenges: [
       "Integrating real-time biometric data from wearable devices.",
@@ -151,24 +151,24 @@ export const PROJECTS: Project[] = [
       "Optimized React Native Reanimated sequences for fluid biometric visualization."
     ],
     results: [
-      "Reached #12 in the Health & Fitness category within 4 weeks.",
-      "Maintained a 4.9-star rating with over 10,000 reviews.",
-      "Average user session length increased by 65% since launch."
+      "A complete conversational-UI framework for AI health coaching, specified screen by screen.",
+      "HealthKit and Google Fit integration patterns documented for the spec.",
+      "A 60fps motion system designed for complex habit-tracking animations."
     ]
   },
   {
     id: "forge",
     category: "Brand Identity",
-    title: "Forge — Developer Tools",
-    description: "Complete brand overhaul for an open-source developer toolchain with 80k+ GitHub stars.",
-    longDescription: "Forge is the backbone of modern developer workflows. With a massive community and a growing ecosystem, they needed a brand identity that reflected their industrial-strength reliability. We built a 'Code-First' design system that lives in terminal windows and enterprise dashboards alike.",
-    metric: "3.2×",
-    metricLabel: "Conversion uplift",
+    title: "Forge — Developer Tools (Concept Study)",
+    description: "Concept study: a 'code-first' brand system for an open-source developer toolchain — monospaced identity, generative binary patterns, Brand API.",
+    longDescription: "Forge is an independent brand concept for a developer toolchain — a specification for what an industrial-strength open-source identity could look like. The 'Code-First' design system was built to live in terminal windows and enterprise dashboards alike, unifying many sub-projects under one visual grammar. Unshipped spec work, shown as a capability demonstration.",
+    metric: "15+",
+    metricLabel: "Sub-projects unified (spec scope)",
     color: "#1A0828",
     accent: "#A78BFA",
     span: "small",
     year: "2024",
-    client: "Forge Open Source Foundation",
+    client: "Independent Concept Spec",
     role: "Brand Strategy & Visual Identity",
     challenges: [
       "Creating a visual language that resonates with hardcore systems engineers.",
@@ -181,25 +181,25 @@ export const PROJECTS: Project[] = [
       "Engineered an automated 'Brand API' for consistent UI implementation."
     ],
     results: [
-      "3.2× increase in enterprise support plan sign-ups.",
-      "25,000+ new GitHub stars following the brand relaunch.",
-      "Successfully unified the identity of 18 distinct open-source projects."
+      "A custom monospaced typeface and generative binary pattern system, specified for CLI-to-billboard scaling.",
+      "A 'Brand API' architecture documented for consistent UI implementation across sub-projects.",
+      "Identity consolidation approach specified for 15+ distinct open-source sub-projects."
     ]
   },
   {
     id: "orbit",
     category: "Web App",
-    title: "Orbit — Project Management",
-    description: "A modular project management suite built for async, remote-first engineering teams.",
-    longDescription: "Orbit is project management stripped of the bloat. Built specifically for high-velocity engineering teams, Orbit prioritizes speed, keyboard shortcuts, and deep Git integration. We engineered a web experience that feels like a desktop application.",
-    metric: "2.1s",
-    metricLabel: "Core Web Vitals",
+    title: "Orbit — Project Management (Concept Study)",
+    description: "Concept exploration: a modular project management suite designed for async, remote-first engineering teams — desktop-class speed, keyboard-first.",
+    longDescription: "Orbit is an independent concept study: project management stripped of the bloat, designed for high-velocity engineering teams that prioritize speed, keyboard shortcuts, and deep Git integration. The spec engineers a web experience that feels like a desktop application. Unshipped spec work — not a client engagement.",
+    metric: "Sub-2s",
+    metricLabel: "Complex-board load budget (spec)",
     color: "#0A1A10",
     accent: "#34D399",
     span: "large",
     orange: true,
     year: "2023",
-    client: "Orbit Async Ltd.",
+    client: "Independent Concept Spec",
     role: "Full Stack Engineering & UX Design",
     challenges: [
       "Eliminating UI lag in complex project boards with 500+ tasks.",
@@ -212,9 +212,9 @@ export const PROJECTS: Project[] = [
       "Engineered a conflict-resolution system using CRDTs for real-time collaboration."
     ],
     results: [
-      "Achieved sub-2s load time on even the most complex project boards.",
-      "Onboarded 150+ Y-Combinator startups in the first 6 months.",
-      "Reduced team-wide project coordination meetings by 40%."
+      "A sub-2-second load budget for 500+ task boards, via virtualization and canvas rendering.",
+      "A CRDT-based conflict-resolution system specified for real-time collaboration.",
+      "Command-palette-first navigation architecture documented for power users."
     ]
   }
 ];

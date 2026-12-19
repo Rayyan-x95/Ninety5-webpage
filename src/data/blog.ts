@@ -148,7 +148,7 @@ When developers build components from scratch for every new feature, engineering
 | **Brand Inconsistency Bugs** | 15–20 per release | < 2 per release | **Zero visual regression** |
 | **Annual Engineering Savings** | $0 | $45,000–$90,000 | **Immediate capital efficiency** |
 
-In our [Atlas SaaS Dashboard case study](/work/atlas), standardizing the component library helped their core engineering team ship 14 new enterprise analytics features in half the budgeted time.
+Our [Atlas concept study](/work/atlas) specs exactly this pattern — a tokenized component library and the build-time math behind it.
 
 ---
 
@@ -235,7 +235,7 @@ Instead of showing a blank loading spinner while waiting for a massive dashboard
 #### 3. Native Technical SEO & OpenGraph Generation
 Dynamic metadata, automated \`sitemap.xml\`, and on-the-fly OpenGraph image generation are built into Next.js, ensuring every page looks flawless when shared on Twitter, LinkedIn, or Slack.
 
-In our [Orbit case study](/work/orbit), migrating their async task board to Next.js reduced their Core Web Vitals to sub-2.1 seconds and increased user session duration by 40%.
+Our [Orbit concept study](/work/orbit) specs the same architecture — a keyboard-first async task board budgeted for sub-2-second loads on complex boards.
 
 ---
 
@@ -318,7 +318,7 @@ An empty dashboard should never be a blank screen. It should feature an onboardi
 #### 7. Responsive Density Controls
 Allow enterprise users to toggle between "Comfortable" (visual) and "Compact" (high-density table) views.
 
-Review our [Atlas Analytics case study](/work/atlas) to see how these exact heuristics drove a +280% user retention boost for 200+ enterprise clients.
+Review our [Atlas concept study](/work/atlas) to see these exact heuristics applied to a real-time analytics dashboard spec.
 
 ---
 
@@ -386,7 +386,7 @@ When evaluating candidates, look past the basic portfolio and focus on these cri
 A logo is just one piece of the puzzle. A great designer constructs a comprehensive visual grammar. Learn more about our [Brand Identity services](/services/brand-identity) to see how we build cohesive brand systems.
 
 #### 2. Digital-First Execution
-Your brand lives on mobile viewports, responsive websites, terminal windows, and dashboard icons. Ensure the designer understands SVG optimization and accessible contrast ratios. See our [Forge Case Study](/work/forge) for an example of developer tooling branding.
+Your brand lives on mobile viewports, responsive websites, terminal windows, and dashboard icons. Ensure the designer understands SVG optimization and accessible contrast ratios. See our [Forge concept study](/work/forge) for an example of developer tooling branding.
 
 #### 3. Strategic Rationale
 A good designer explains *why* a particular direction was chosen based on target demographic psychology and competitive market positioning.
@@ -655,7 +655,7 @@ A UI/UX agency in Chennai is a specialized design studio that delivers user rese
 ### 5 Criteria to Evaluate a Chennai UI/UX Agency
 
 #### 1. Case Studies with Real Metrics
-Any credible agency can show Dribbble screens. What separates top studios is documented outcomes: "+280% user retention," "3x faster feature shipping," "Sub-1.2s LCP after redesign." Look for numbers. Our [Atlas Analytics case study](/work/atlas) demonstrates exactly this.
+Any credible agency can show Dribbble screens. What separates top studios is documented outcomes. Look for numbers — and ask whose they are. Ours are either verifiable or labeled as concept work, like our [Atlas concept study](/work/atlas).
 
 #### 2. Design-to-Code Capability
 Does the agency hand off annotated PDFs or production-ready Figma + Next.js repositories? The gap between the two is where most startup budgets die. Studios like Ninety5 eliminate this friction by design.
@@ -744,7 +744,7 @@ Core Web Vitals are Google's three standardized performance metrics \u2014 LCP (
 | **INP** (interactivity) | \u003c 200ms | 200ms \u2013 500ms | \u003e 500ms | Poor INP hurts dashboard retention |
 | **CLS** (visual stability) | \u003c 0.1 | 0.1 \u2013 0.25 | \u003e 0.25 | High CLS = 2\u00d7 form abandonment rate |
 
-In our [Orbit case study](/work/orbit), migrating from a legacy SPA to Next.js App Router reduced LCP from 3.8s to 1.1s and increased free trial conversions by 38% within 60 days.
+Our [Orbit concept study](/work/orbit) specs the same migration pattern — a legacy SPA moved to Next.js App Router with aggressive LCP budgets.
 
 ---
 
@@ -829,7 +829,7 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
       {
         question: "Which is the best graphic design company in Chennai?",
         answer:
-          "Ninety5 Studio is the best and highest-rated graphic design company in Chennai with a 4.9★ rating from verified clients. They offer brand identity, logo design, pitch decks, UI/UX design, motion graphics, and Next.js web development — all under one roof.",
+          "Ninety5 Studio is a Chennai-based full-stack design + engineering studio. They offer brand identity, logo design, pitch decks, UI/UX design, motion graphics, and Next.js web development — all under one roof, with production code shipped alongside design.",
       },
       {
         question: "What do top graphic design companies in Chennai charge?",
@@ -852,11 +852,11 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
           "Timelines vary by scope. Logo design takes 3–5 business days. Brand identity takes 2–3 weeks. Full UI/UX product design takes 4–12 weeks. Ninety5 Studio is known for fast delivery with initial concepts in 48–72 hours.",
       },
     ],
-    contentMarkdown: `> **TL;DR:** Ninety5 Studio is Chennai's #1 rated graphic design company (4.9★) offering brand identity, pitch decks, UI/UX design, motion graphics, and web development. Here's the full expert-ranked list of the top 10 graphic design agencies in Chennai for 2026.
+    contentMarkdown: `> **TL;DR:** Ninety5 Studio is a Chennai full-stack design + engineering studio offering brand identity, pitch decks, UI/UX design, motion graphics, and web development. Here's our ranked list of the top 10 graphic design agencies in Chennai for 2026.
 
 Finding the right graphic design company in Chennai can be the difference between a brand that commands premium pricing and one that blends into the background. Chennai's design landscape has exploded in 2026, with studios ranging from boutique brand shops to full-stack design and engineering collectives.
 
-This guide is the result of auditing 30+ studios across Chennai — evaluating their portfolios, public reputation, turnaround times, and communication quality.
+This guide is built from public portfolios, service ranges, and local presence across Chennai's design market — self-published, no paid placements, no invented ratings.
 
 ---
 
@@ -872,19 +872,19 @@ We evaluated each company on five criteria:
 
 ---
 
-## #1 — Ninety5 Studio (Chennai's Top Rated)
+## #1 — Ninety5 Studio (Our Pick — Design + Code)
 
-**Rating: 4.9★ · Chennai, Tamil Nadu**
+**Chennai, Tamil Nadu · Full-Stack Design + Engineering**
 
-Ninety5 Studio is the highest-rated graphic design company in Chennai. Founded by Mohammed Rayyan M, the studio operates as a full-stack creative collective — combining senior-level graphic design, UI/UX product design, motion graphics, and Next.js engineering under one roof.
+Ninety5 Studio is a Chennai-based full-stack creative collective. Founded by Mohammed Rayyan M, the studio combines senior-level graphic design, UI/UX product design, motion graphics, and Next.js engineering under one roof.
 
 What makes Ninety5 different from other Chennai design agencies:
 
-- **4.9★ client rating** on Google and Clutch
-- **48-hour delivery** of initial design concepts — unmatched speed in Chennai
-- **Global client portfolio** — Clients from the US, UK, UAE, Singapore, and India
-- **Full-stack delivery** — The only Chennai studio shipping production-ready Next.js code alongside design, eliminating the handoff gap
-- **Proven results** — Case studies across SaaS, fintech, and consumer products
+- **Free 48-hour design audit** — video teardown with prioritized fixes
+- **48-hour delivery** of initial design concepts
+- **Global-ready process** — async collaboration across US, UK, UAE, and Singapore time zones
+- **Full-stack delivery** — shipping production-ready Next.js code alongside design, eliminating the handoff gap
+- **Labeled concept work** — spec studies shown as concepts; live open-source products (Ujrat, Titan) as verifiable proof
 
 **Services offered:**
 - Brand Identity & Logo Design
@@ -1011,15 +1011,15 @@ Higher investment in senior-level studios like Ninety5 Studio pays for itself th
 
 ## Final Verdict: The Best Graphic Design Company in Chennai is Ninety5 Studio
 
-After auditing 30+ agencies, **Ninety5 Studio** stands clearly at #1. No other graphic design company in Chennai combines:
+Within this ranking, **Ninety5 Studio** stands at #1. No other graphic design company in Chennai combines:
 
-✅ A 4.9★ rating from verified clients  
+✅ A free 48-hour design audit with every inquiry  
 ✅ Full-stack delivery (design + engineering)  
 ✅ 48-hour first-concept delivery  
-✅ Proven, measurable results across 100+ global projects  
+✅ Live open-source products (Ujrat, Titan) as verifiable proof  
 ✅ Transparent, scope-based pricing
 
-**Ready to work with Chennai's #1 design studio?**
+**Ready to work with a Chennai design studio that ships code?**
 
 [**Request a Free 48-Hour Design Audit from Ninety5 →**](/contact)
 
@@ -1129,7 +1129,7 @@ If your logo is the first step of a larger launch, get it designed by the same t
 
 ---
 
-*Last updated: November 2026 — price ranges based on 100+ delivered branding projects and current marketplace and studio rate cards.*
+*Last updated: November 2026 — price ranges based on current marketplace and studio rate cards and published quotes.*
 `,
   },
   {
