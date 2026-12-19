@@ -33,7 +33,7 @@ const DELIVERABLES = [
 // In-house, verifiable proof only — client claims stay out until verified (marketing plan OD1)
 const PROOF = [
   { metric: "100/100", label: "Core Web Vitals on Ujrat, our in-house product" },
-  { metric: "5,000+", label: "Rate calculations run on Ujrat by freelancers worldwide" },
+  { metric: "0%", label: "Gateway commission on Ujrat's direct UPI payments" },
   { metric: "< 24h", label: "Response time on every inquiry and audit request" },
 ];
 

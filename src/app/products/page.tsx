@@ -24,29 +24,29 @@ const PRODUCTS = [
   {
     id: "ujrat",
     name: "Ujrat (أجرة)",
-    tagline: "Freelance Rate Calculator & Invoicing Engine (React 19)",
-    badge: "React 19 SaaS Tool",
+    tagline: "GST Invoicing & Zero-Fee UPI Payments Platform",
+    badge: "Free Forever · 0% Commission",
     badgeType: "orange",
-    desc: "Ujrat is Ninety5's in-house financial engineering tool built with React 19 for independent designers, developers, and creative agencies. It computes exact minimum hourly rates factoring in taxes, billable utilization ratios, business overheads, and target profit margins, featuring an instant client-side vector PDF invoice generator.",
+    desc: "Ujrat is Ninety5's in-house platform for India's independent professionals and small agencies: proposals, e-contracts, and GST-compliant invoices — with direct UPI collections that settle payments straight into your bank account at zero gateway commission. The core workspace is free forever.",
     liveUrl: "https://ujrat.ninety5.in/",
     githubUrl: "https://github.com/rayyan-x95/ujrat",
     caseStudyUrl: "/work/ujrat",
     techStack: ["React 19", "TypeScript", "Tailwind CSS", "jspdf", "Lucide Icons", "Vercel Edge"],
     features: [
-      "Built with modern React 19 concurrent architecture for zero input lag",
-      "Actuarial hourly rate algorithm factoring in taxes & non-billable hours",
-      "Client-side vector PDF invoice generation with zero server round-trips",
-      "Multi-currency conversion engine (USD, INR, EUR, GBP)",
-      "100/100 Core Web Vitals with sub-300ms First Contentful Paint",
+      "GST engine with intra-state CGST + SGST and inter-state IGST splits, SAC 998314, and locked tax snapshots",
+      "GSTR-1 CSV export for friction-free filing",
+      "Direct UPI QR codes & app links with UTR verification — 0% platform commission",
+      "Zero-signup client portals: proposals, agreements, invoices, and payment-gated file release",
+      "Free-forever core workspace — no subscription tiers, no per-client limits",
     ],
-    metric: "₹18.4L+",
-    metricLabel: "Invoices Calculated",
-    terminalPreview: `$ npx ujrat --calculate
-> React 19 Engine Initialized
-> Analyzing billable utilization ratio: 75%
-> Accounting for equipment depreciation & taxes...
-> Optimal Rate: $85.00/hr (₹7,000/hr)
-> Generated Vector PDF in 14ms ✓`,
+    metric: "0%",
+    metricLabel: "Gateway Commission",
+    terminalPreview: `$ npx ujrat --invoice
+> GST Engine Initialized
+> Place of supply: Tamil Nadu (intra-state)
+> CGST 9% + SGST 9% applied · SAC 998314
+> GSTR-1 CSV ready ✓
+> UPI QR generated · UTR pending settlement`,
   },
   {
     id: "titan",

@@ -27,37 +27,37 @@ export const PROJECTS: Project[] = [
   {
     id: "ujrat",
     category: "In-House SaaS Tool",
-    title: "Ujrat — Freelance Rate Calculator & Dynamic Invoicing Suite",
-    description: "In-house financial intelligence tool built with React 19 for freelancers and agencies to calculate exact hourly rates and generate instant PDF invoices.",
-    longDescription: "Ujrat (أجرة - compensation / wage) is Ninety5's in-house financial engineering tool built with React 19 specifically for independent digital craftspeople, agencies, and freelance consultants. Built to eliminate under-pricing and financial ambiguity, Ujrat calculates baseline hourly rates, factoring in taxes, billable utilization ratios, business overheads, and target profit margins. It features an integrated client invoice builder with multi-currency conversion and instant client-side vector PDF generation.",
-    metric: "₹18.4L+",
-    metricLabel: "Invoices Generated",
+    title: "Ujrat — Free GST Invoicing & Zero-Fee UPI Payments Platform",
+    description: "In-house platform for Indian freelancers and agencies: proposals, e-contracts, GST-compliant invoices (CGST/SGST/IGST), GSTR-1 CSV export, and direct zero-commission UPI collections.",
+    longDescription: "Ujrat (أجرة - compensation / wage) is Ninety5's in-house platform for India's independent professionals and small agencies. It unifies the full client-billing workflow — proposals, e-contracts, and GST-compliant invoices — with direct UPI collections that settle payments straight into the freelancer's bank account at zero gateway commission. The GST engine inspects workspace state and the client's place of supply to apply the correct CGST + SGST or IGST split under SAC 998314, exports GSTR-1 CSV reports, and locks issued tax snapshots. Client handoff runs through zero-signup private portals: clients review proposals, accept contracts, view invoices, and receive files gated on payment — no account required.",
+    metric: "0%",
+    metricLabel: "Gateway Commission",
     color: "#232323",
     accent: "#2D80C3",
     span: "large",
     orange: true,
     year: "2025",
     client: "Ninety5 In-House Labs",
-    role: "React 19 Frontend Engineering & UI Design",
+    role: "Product Design & Frontend Engineering",
     liveUrl: "https://ujrat.ninety5.in/",
     githubUrl: "https://github.com/rayyan-x95/ujrat",
     inHouse: true,
     badge: "Ninety5 In-House Product",
     techStack: ["React 19", "TypeScript", "Tailwind CSS", "jspdf", "Lucide Icons", "Vercel Edge"],
     challenges: [
-      "Designing an intuitive financial formula that accounts for non-billable hours, self-employment taxes, equipment depreciation, and vacation time.",
-      "Rendering client-side PDF invoices with precise print margins, vector typography, and zero server round-trips using React 19.",
-      "Creating a friction-free UI that provides instant numerical feedback as users adjust salary targets and hours worked."
+      "Encoding India's GST logic: place-of-supply rules that split every invoice correctly into intra-state CGST + SGST or inter-state IGST, with SAC codes and immutable tax snapshots.",
+      "Removing every signup barrier from client handoff: proposals, contract acceptance, invoice viewing, and file release behind a single private link.",
+      "Keeping collections fee-free: routing money directly to the freelancer's UPI ID via dynamic QR codes and app links, with verifiable UTR references and clean GSTR-1 records."
     ],
     solutions: [
-      "Engineered an actuarial financial model that calculates true minimum billable rates and suggested retainer quotes in real-time.",
-      "Implemented a client-side invoice canvas with dynamic currency selection (USD, INR, EUR, GBP) and automatic tax computation.",
-      "Constructed a high-contrast neo-brutalist interface with instant keyboard navigation and local storage persistence."
+      "Engineered a GST calculator that derives the correct tax split from workspace state and place of supply, exports GSTR-1 CSV, and locks issued tax snapshots against edits.",
+      "Built zero-auth client portals with payment-gated file release — one private link for everything clients need, no account ever required.",
+      "Integrated dynamic UPI QR codes and app links with UTR verification, so settlements land directly in the freelancer's bank account with a 0% platform commission."
     ],
     results: [
-      "Over 5,000+ active freelance rate calculations run across the global community.",
-      "100/100 Core Web Vitals score with sub-300ms First Contentful Paint.",
-      "Open-source GitHub repository built with React 19 for maximum frontend agility."
+      "100/100 Core Web Vitals score on the production build.",
+      "Core workspace free forever — no subscription tiers and no per-client limits.",
+      "Open-source GitHub repository; payments settle directly to the freelancer's UPI ID."
     ]
   },
   {
