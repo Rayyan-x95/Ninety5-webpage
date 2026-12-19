@@ -1,6 +1,7 @@
 "use client";
 
 import { useReveal } from "@/hooks/useReveal";
+import { track } from "@vercel/analytics/react";
 import styles from "./AuditBanner.module.css";
 
 export default function AuditBanner() {
@@ -25,7 +26,12 @@ export default function AuditBanner() {
           </div>
 
           <div className={styles.ctaGroup}>
-            <a href="/contact?audit=true" className={styles.btnAudit} id="audit-banner-btn">
+            <a
+              href="/audit"
+              className={styles.btnAudit}
+              id="audit-banner-btn"
+              onClick={() => track("audit_cta_click", { location: "audit_banner" })}
+            >
               <span>Claim Free 48h Audit</span>
               <span>↗</span>
             </a>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@vercel/analytics/react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { PROJECTS } from "@/data/projects";
@@ -404,6 +405,7 @@ export default function ServicePageTemplate({ data }: Props) {
                   fontWeight: 800,
                   boxShadow: "6px 6px 0 var(--color-dark)",
                 }}
+                onClick={() => track("audit_cta_click", { location: `service_page_${data.slug}` })}
               >
                 Get a free audit ↗
               </a>

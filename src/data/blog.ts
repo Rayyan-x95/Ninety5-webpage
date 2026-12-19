@@ -100,7 +100,7 @@ A: You can request a Free 48-Hour UX Audit or submit a brief at ninety5.in/conta
 
 ---
 
-> **Most founders overpay for design by 40%.** Audit your design spend in 48 hours — completely free. [**Get Your Free Design Audit ↗**](/contact?audit=true)
+> **Most founders overpay for design by 40%.** Audit your design spend in 48 hours — completely free. [**Get Your Free Design Audit ↗**](/audit)
 `
   },
   {
@@ -182,7 +182,7 @@ A: A complete token-driven design system with Figma kits and React components ty
 
 ---
 
-> **Every week without a design system costs your engineering team ~$1,200 in duplicated work.** Start fixing it today — free audit, results in 48 hours. [**Audit Your Design System ↗**](/contact?audit=true)
+> **Every week without a design system costs your engineering team ~$1,200 in duplicated work.** Start fixing it today — free audit, results in 48 hours. [**Audit Your Design System ↗**](/audit)
 `
   },
   {
@@ -258,7 +258,7 @@ A: Our full-stack engineering sprints take an approved Figma design system and s
 
 ---
 
-> **A bloated JS bundle is silently killing your conversion rate.** Every 100ms of latency costs 1% in revenue. Get a free performance teardown — delivered in 48 hours. [**Get Your Free Performance Audit ↗**](/contact?audit=true)
+> **A bloated JS bundle is silently killing your conversion rate.** Every 100ms of latency costs 1% in revenue. Get a free performance teardown — delivered in 48 hours. [**Get Your Free Performance Audit ↗**](/audit)
 `
   },
   {
@@ -341,7 +341,7 @@ A: Yes. We conduct progressive redesigns, building a parallel tokenized design s
 
 ---
 
-> **High churn is often a design failure, not a product failure.** Unlock hidden retention with a data-driven UX teardown. [**Request Your Free Audit ↗**](/contact?audit=true)
+> **High churn is often a design failure, not a product failure.** Unlock hidden retention with a data-driven UX teardown. [**Request Your Free Audit ↗**](/audit)
 `
   },
   {
@@ -431,7 +431,7 @@ Brand identity in Chennai typically ranges from \u20B925,000 for a starter logo 
 * Post-launch support: 90-day bug/mismatch fixes and template refresh.
 
 
-> **Your brand is losing deals to better-looking competitors — every day.** Get a free Chennai brand audit and see exactly what's holding you back. [**Get Your Free Brand Audit ↗**](/contact?audit=true)
+> **Your brand is losing deals to better-looking competitors — every day.** Get a free Chennai brand audit and see exactly what's holding you back. [**Get Your Free Brand Audit ↗**](/audit)
 `
   },
   {
@@ -517,7 +517,7 @@ A: Submit your brief at ninety5.in/contact or request a Free 48-Hour UX Audit. W
 
 ---
 
-> **Most products launch with $50K in preventable design debt baked in.** Is yours one of them? Find out — free audit in 48 hours. [**Request Your Free Audit ↗**](/contact?audit=true)
+> **Most products launch with $50K in preventable design debt baked in.** Is yours one of them? Find out — free audit in 48 hours. [**Request Your Free Audit ↗**](/audit)
 `
   },
   {
@@ -699,7 +699,7 @@ A: Yes. While based in Chennai, Ninety5 Studio serves global startups and enterp
 
 ---
 
-> **The wrong agency costs you 6 months and a product rewrite.** Get a free audit of your current design before you commit to anyone. [**Request Your Free Audit \u2197**](/contact?audit=true)
+> **The wrong agency costs you 6 months and a product rewrite.** Get a free audit of your current design before you commit to anyone. [**Request Your Free Audit \u2197**](/audit)
 `
   },
   {
@@ -806,7 +806,7 @@ A: INP measures responsiveness to user input. A Poor INP (\u003e500ms) makes das
 
 ---
 
-> **Your Core Web Vitals score is a conversion rate problem.** Get a free performance teardown \u2014 we'll show you exactly where you're losing signups. [**Request Your Free Performance Audit \u2197**](/contact?audit=true)
+> **Your Core Web Vitals score is a conversion rate problem.** Get a free performance teardown \u2014 we'll show you exactly where you're losing signups. [**Request Your Free Performance Audit \u2197**](/audit)
 `
   },
   {
@@ -1514,7 +1514,7 @@ Then recheck after 30 days. A checklist is useful only when it becomes a release
 
 ---
 
-> **Want someone else to run this audit on your site?** Get a focused 25-point review with recommendations in 48 hours. [**Request a Free Website Audit ↗**](/contact?audit=true)
+> **Want someone else to run this audit on your site?** Get a focused 25-point review with recommendations in 48 hours. [**Request a Free Website Audit ↗**](/audit)
 `,
   },
 ];
