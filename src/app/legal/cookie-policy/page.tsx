@@ -41,9 +41,9 @@ const SECTIONS = [
     title: "Cookies We Use",
     body: "We use only the minimum number of cookies required to operate this website effectively. Our cookies fall into the following categories:",
     items: [
-      "Essential cookies — Required for the website to function (session management, security). Cannot be disabled.",
-      "Analytics cookies — Anonymised data on page views and session duration via Vercel Analytics. No personal data collected.",
-      "Preference cookies — Remembering your consent choices and UI preferences across visits.",
+      "Essential cookies - Required for the website to function (session management, security). Cannot be disabled.",
+      "Analytics cookies - Anonymised data on page views and session duration via Vercel Analytics. No personal data collected.",
+      "Preference cookies - Remembering your consent choices and UI preferences across visits.",
     ],
   },
   {
@@ -52,8 +52,8 @@ const SECTIONS = [
     title: "Third-Party Cookies",
     body: "Some third-party services embedded in this site may set their own cookies. We do not use third-party advertising or remarketing cookies. The third-party services we use include:",
     items: [
-      "Vercel Analytics — Privacy-respecting, GDPR-compliant anonymous analytics",
-      "Google Fonts — Font delivery (no tracking cookies set)",
+      "Vercel Analytics - Privacy-respecting, GDPR-compliant anonymous analytics",
+      "Google Fonts - Font delivery (no tracking cookies set)",
     ],
   },
   {
@@ -102,7 +102,7 @@ export default function CookiePolicyPage() {
               <h1 className={styles.title}>Cookie Policy</h1>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: "1.375rem", fontWeight: 700, color: "var(--color-brand-blue)", maxWidth: "760px", lineHeight: 1.45, marginBottom: "2rem" }}>
-              How we use cookies — and how you stay in full control.
+              How we use cookies - and how you stay in full control.
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>

@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      // High-priority local SEO landing page — targets "top graphic design companies Chennai"
+      // High-priority local SEO landing page - targets "top graphic design companies Chennai"
       url: `${baseUrl}/top-graphic-design-companies-chennai`,
       lastModified: siteLastUpdated,
       changeFrequency: 'monthly',
@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      // Primary conversion landing page — free 48h audit funnel
+      // Primary conversion landing page - free 48h audit funnel
       url: `${baseUrl}/audit`,
       lastModified: siteLastUpdated,
       changeFrequency: 'monthly',
@@ -123,7 +123,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: post.coverImage ? [`${baseUrl}${post.coverImage}`] : undefined,
   }));
 
-  // Subdomain sitemaps (ujrat.ninety5.in, rayyan.ninety5.in) are referenced in public/sitemap-index.xml and public/robots.txt — not mixed into this single-host urlset
+  // Subdomain sitemaps (ujrat.ninety5.in, rayyan.ninety5.in) are referenced in public/sitemap-index.xml and public/robots.txt - not mixed into this single-host urlset
 
   return [
     ...coreRoutes,

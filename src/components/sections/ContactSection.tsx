@@ -7,7 +7,7 @@ import styles from "./ContactSection.module.css";
 
 const INFO = [
   { label: "UPLINK", value: "hello@ninety5.in", href: "mailto:hello@ninety5.in", live: false },
-  { label: "AVAILABILITY", value: `OPEN — ${new Date().toLocaleString('en-IN', { month: 'short', year: 'numeric' }).toUpperCase()}`, href: null, live: true },
+  { label: "AVAILABILITY", value: `OPEN - ${new Date().toLocaleString('en-IN', { month: 'short', year: 'numeric' }).toUpperCase()}`, href: null, live: true },
   { label: "RESPONSE", value: "Within 24 hours", href: null, live: false },
   { label: "LOCATION", value: "Chennai, India (Remote)", href: null, live: false },
 ];
@@ -60,7 +60,7 @@ export default function ContactSection() {
             </h2>
             <p className={styles.sub}>
               Tell us about your idea. We read every message and reply within
-              24 hours — usually much sooner.
+              24 hours - usually much sooner.
             </p>
             <div className={styles.infoGrid}>
               {INFO.map((row) => (
@@ -150,7 +150,7 @@ export default function ContactSection() {
                       name="message"
                       className={styles.textarea}
                       rows={4}
-                      placeholder="Tell us about your project — goals, timeline, and budget..."
+                      placeholder="Tell us about your project - goals, timeline, and budget..."
                       required
                     />
                   </div>

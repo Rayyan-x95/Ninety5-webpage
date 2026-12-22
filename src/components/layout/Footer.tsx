@@ -27,8 +27,8 @@ const FOOTER_LINKS = {
     { label: "Top 10 Agencies in Chennai", href: "/top-graphic-design-companies-chennai" },
     { label: "FAQ", href: "/faq" },
     { label: "Contact", href: "/contact" },
-    { label: "Founder — Mohammed Rayyan M", href: "https://rayyan.ninety5.in" },
-    { label: "Ujrat — Free Invoicing SaaS", href: "https://ujrat.ninety5.in" },
+    { label: "Founder - Mohammed Rayyan M", href: "https://rayyan.ninety5.in" },
+    { label: "Ujrat - Free Invoicing SaaS", href: "https://ujrat.ninety5.in" },
   ],
   Legal: [
     { label: "Privacy Policy", href: "/legal/privacy-policy" },
@@ -54,7 +54,7 @@ export default function Footer() {
             <div className={styles.logo}>
               <Image
                 src="/logo-footer.png"
-                alt="Ninety5 Studio — Chennai, India"
+                alt="Ninety5 Studio - Chennai, India"
                 width={224}
                 height={64}
                 className={styles.logoImage}

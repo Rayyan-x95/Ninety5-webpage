@@ -2,16 +2,16 @@ import ServicePageTemplate, { ServicePageData } from "../ServicePageTemplate";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Next.js Web Development & Full-Stack Engineering",
+  title: "Next.js Web Development Company",
   description:
-    "Engineering blazing-fast, sub-second Next.js web applications, React Server Components, and Technical SEO architectures for high-growth tech startups.",
+    "Engineering sub-second Next.js web applications, React Server Components, and Technical SEO architectures for high-growth tech startups.",
   alternates: {
     canonical: "https://www.ninety5.in/services/web-development",
   },
   openGraph: {
     title: "Next.js Web Development Services | Ninety5 Studio",
     description:
-      "Building blazing-fast, SEO-optimized, and highly secure web applications using modern React and Next.js frontend frameworks.",
+      "Building SEO-optimized, and highly secure web applications using modern React and Next.js frontend frameworks.",
     url: "https://www.ninety5.in/services/web-development",
     type: "website",
   },
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
 const DATA: ServicePageData = {
   slug: "web-development",
   title: "Web Development",
-  lead: "Engineering blazing-fast, SEO-optimized web experiences with modern React and Next.js frameworks.",
-  bodyText: "We don't build generic marketing pages. We engineer high-performance web applications that convert traffic. By combining Next.js Server Components, static generation, clean CSS modules, and custom micro-animations, we deliver websites with near-perfect Lighthouse scores and robust security.",
+  lead: "Engineering SEO-optimized web experiences with modern React and Next.js frameworks.",
+  bodyText: "We don't build generic marketing pages. We engineer high-performance web applications that convert traffic. By combining Next.js Server Components, static generation, clean CSS modules, and custom micro-animations, we deliver websites with near-perfect Lighthouse scores and solid security.",
   capabilities: [
-    { icon: "⟨/⟩", title: "Next.js & React", body: "Full-stack React architectures leveraging Server Components for fast initial loads and reduced JS payloads." },
+    { icon: "⟨/⟩", title: "Next.js & React", body: "Full-stack React architectures using Server Components for fast initial loads and reduced JS payloads." },
     { icon: "🔍", title: "Technical SEO", body: "Structured schema markup, semantic HTML structure, dynamic sitemaps, and Core Web Vitals optimization.", alt: true },
     { icon: "♒", title: "Custom Animations", body: "Fluid, hardware-accelerated transitions using GSAP and CSS animations that feel premium." },
     { icon: "⊞", title: "CMS Integrations", body: "Connecting headless systems (Sanity, Contentful) to give your marketing teams self-serve editing power.", alt: true },
@@ -62,7 +62,7 @@ const DATA: ServicePageData = {
   faqs: [
     {
       q: "Do you use Tailwind or Vanilla CSS?",
-      a: "We utilize Vanilla CSS and CSS Modules. This prevents styling conflicts, ensures complete design flexibility, keeps CSS bundle sizes to a minimum, and maintains strict separation of concerns.",
+      a: "We use Vanilla CSS and CSS Modules. This prevents styling conflicts, ensures complete design flexibility, keeps CSS bundle sizes to a minimum, and maintains strict separation of concerns.",
     },
     {
       q: "Will my team be able to edit page copy?",
@@ -70,7 +70,7 @@ const DATA: ServicePageData = {
     },
     {
       q: "How do you guarantee page performance?",
-      a: "We optimize assets (WebP/AVIF compression, Next.js image priority), lazy-load non-critical animations, utilize server-side caching, and host builds on edge networks like Vercel to guarantee sub-second load times.",
+      a: "We optimize assets (WebP/AVIF compression, Next.js image priority), lazy-load non-critical animations, use server-side caching, and host builds on edge networks like Vercel to guarantee sub-second load times.",
     },
   ],
 };

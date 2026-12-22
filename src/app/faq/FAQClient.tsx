@@ -12,17 +12,17 @@ const FAQS = [
   {
     num: "02",
     q: "What is your technology stack?",
-    a: "Next.js, React, TypeScript, React Native, and robust headless CMS solutions (Sanity, Contentful). For e-commerce: Shopify Hydrogen. We use what is proven, fast, and scalable — not what is trendy.",
+    a: "Next.js, React, TypeScript, React Native, and headless CMS solutions (Sanity, Contentful). For e-commerce: Shopify Hydrogen. We use what is proven, fast, and scalable - not what is trendy.",
   },
   {
     num: "03",
     q: "What is a typical project timeline?",
-    a: "Most projects range from 8 to 16 weeks depending on technical complexity. Discovery & Strategy: 2 weeks. Design & Engineering: 4–10 weeks. QA & Launch: 2 weeks. We move faster than traditional agencies.",
+    a: "Most projects range from 8 to 16 weeks depending on technical complexity. Discovery & Strategy: 2 weeks. Design & Engineering: 4-10 weeks. QA & Launch: 2 weeks. We move faster than traditional agencies.",
   },
   {
     num: "04",
     q: "Do you handle marketing or growth?",
-    a: "We focus strictly on product design and engineering. We build the rocket; you fly it. We can, however, recommend world-class marketing and growth partners we have vetted personally.",
+    a: "We focus strictly on product design and engineering. We build the rocket; you fly it. We can, however, recommend senior marketing and growth partners we have vetted personally.",
   },
   {
     num: "05",

@@ -26,17 +26,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${project.title.split(" — ")[0]} — ${project.category} Case Study`,
+    title: `${project.title.split(" - ")[0]} - ${project.category} Case Study`,
     description: project.description,
     openGraph: {
-      title: `${project.title.split(" — ")[0]} — Ninety5 Case Study`,
+      title: `${project.title.split(" - ")[0]} - Ninety5 Case Study`,
       description: project.description,
       type: "article",
       url: `https://www.ninety5.in/work/${project.id}`,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.title.split(" — ")[0]} — ${project.category} Case Study`,
+      title: `${project.title.split(" - ")[0]} - ${project.category} Case Study`,
       description: project.description,
     },
     alternates: {
@@ -119,7 +119,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <div className={styles.eyebrow}>
               <span className={styles.eyebrowLine} />
               <span className={styles.eyebrowText}>
-                {project.inHouse ? "NINETY5 IN-HOUSE PRODUCT" : "CASE STUDY"} — {project.year}
+                {project.inHouse ? "NINETY5 IN-HOUSE PRODUCT" : "CASE STUDY"} - {project.year}
               </span>
             </div>
             <h1 className={styles.title}>{project.title}</h1>

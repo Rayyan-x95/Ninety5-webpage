@@ -15,7 +15,7 @@ const FAQS = [
     id: "faq-2",
     question: "How long does a typical project take?",
     answer:
-      "Landing pages and brand systems take 2–4 weeks. Full-scale product design or MVP development runs 6–10 weeks. Retainer engagements provide continuous sprint velocity with weekly production releases.",
+      "Landing pages and brand systems take 2-4 weeks. Full-scale product design or MVP development runs 6-10 weeks. Retainer engagements provide continuous sprint velocity with weekly production releases.",
   },
   {
     id: "faq-3",
@@ -74,7 +74,7 @@ export default function FAQ() {
           </div>
           <p className={styles.sub}>
             Still have questions? Book a free call and we&apos;ll answer
-            anything — no pitch, no pressure.
+            anything - no pitch, no pressure.
           </p>
         </div>
 
@@ -112,7 +112,7 @@ export default function FAQ() {
         <div className={`reveal ${styles.cta}`}>
           <div>
             <div className={styles.ctaTitle}>Still have questions?</div>
-            <div className={styles.ctaSub}>Book a free 30-min call — no pitch, just answers.</div>
+            <div className={styles.ctaSub}>Book a free 30-min call - no pitch, just answers.</div>
           </div>
           <a href="#contact" className="btn btn-secondary btn-large" id="faq-cta-btn">
             Book a Free Call ↗

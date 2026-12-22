@@ -49,7 +49,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1024,
         height: 682,
-        alt: "Ninety5 Studio — graphic design, UI/UX and web development in Chennai",
+        alt: "Ninety5 Studio - graphic design, UI/UX and web development in Chennai",
       },
     ],
   },
@@ -134,13 +134,13 @@ const jsonLd = {
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Graphic Design & Digital Product Services — Chennai, India",
+        "name": "Graphic Design & Digital Product Services - Chennai, India",
         "itemListElement": [
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Graphic Design & Brand Collateral — Chennai",
+              "name": "Graphic Design & Brand Collateral - Chennai",
               "url": "https://www.ninety5.in/services/graphic-design",
               "description": "Top-rated graphic design services in Chennai: logo design, brand identity, pitch decks, social media graphics, and print collateral.",
               "areaServed": { "@type": "City", "name": "Chennai" }

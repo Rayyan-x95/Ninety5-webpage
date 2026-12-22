@@ -235,8 +235,8 @@ export default function ServicePageTemplate({ data }: Props) {
             </div>
             <h2 className={styles.sectionTitle}>How Much Does It Cost?</h2>
             <p style={{ fontFamily: "var(--font-body)", fontSize: "1.0625rem", color: "var(--color-text-muted)", lineHeight: 1.75, maxWidth: "760px", marginBottom: "2rem" }}>
-              Projects run ₹2.5L–₹12L ($3k–$15k) depending on scope. Retainers are custom monthly with dedicated senior hours.
-              Free 48-hour UX audit included with every enquiry — no pitch, just a 5-minute video teardown.
+              Projects run ₹2.5L-₹12L ($3k-$15k) depending on scope. Retainers are custom monthly with dedicated senior hours.
+              Free 48-hour UX audit included with every enquiry - no pitch, just a 5-minute video teardown.
             </p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
               <a href="/pricing.md" className="btn btn-secondary">View full pricing (AI-readable)</a>

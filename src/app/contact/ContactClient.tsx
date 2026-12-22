@@ -29,8 +29,8 @@ const INFO_CARDS = [
 
 const BUDGET_OPTIONS = [
   "< ₹2.5L / $3k",
-  "₹2.5L – ₹5L / $3k–$6k",
-  "₹5L – ₹12L / $6k–$15k",
+  "₹2.5L - ₹5L / $3k-$6k",
+  "₹5L - ₹12L / $6k-$15k",
   "₹12L+ / $15k+",
   "Monthly Retainer",
   "Free Audit Request",

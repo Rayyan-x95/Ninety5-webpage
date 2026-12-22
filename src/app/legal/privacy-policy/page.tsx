@@ -59,10 +59,10 @@ const SECTIONS = [
     title: "Third Parties",
     body: "We utilise a small number of industry-standard third-party services, all of which are GDPR and CCPA compliant. These include:",
     items: [
-      "Vercel — Hosting and edge network (vercel.com/privacy)",
-      "Google Analytics — Anonymous usage analytics",
-      "Resend — Transactional email delivery",
-      "Cloudflare — DDoS protection and DNS",
+      "Vercel - Hosting and edge network (vercel.com/privacy)",
+      "Google Analytics - Anonymous usage analytics",
+      "Resend - Transactional email delivery",
+      "Cloudflare - DDoS protection and DNS",
     ],
   },
   {
@@ -71,11 +71,11 @@ const SECTIONS = [
     title: "Your Rights",
     body: "Under GDPR, CCPA, and equivalent global frameworks, you have the following rights regarding your personal data. To exercise any of these rights, contact us at <a href='mailto:hello@ninety5.in' style='color: inherit; text-decoration: underline;'>hello@ninety5.in</a>:",
     items: [
-      "Right of access — Request a copy of all data we hold on you",
-      "Right to rectification — Correct inaccurate or incomplete data",
-      "Right to erasure — Request permanent deletion of your data",
-      "Right to portability — Receive your data in a machine-readable format",
-      "Right to object — Opt out of marketing communications at any time",
+      "Right of access - Request a copy of all data we hold on you",
+      "Right to rectification - Correct inaccurate or incomplete data",
+      "Right to erasure - Request permanent deletion of your data",
+      "Right to portability - Receive your data in a machine-readable format",
+      "Right to object - Opt out of marketing communications at any time",
     ],
   },
   {
@@ -120,7 +120,7 @@ export default function PrivacyPolicyPage() {
               <h1 className={styles.title}>Privacy Policy</h1>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: "1.375rem", fontWeight: 700, color: "var(--color-brand-blue)", maxWidth: "760px", lineHeight: 1.45, marginBottom: "2rem" }}>
-              How we collect, use, and protect your data — with complete transparency.
+              How we collect, use, and protect your data - with complete transparency.
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>

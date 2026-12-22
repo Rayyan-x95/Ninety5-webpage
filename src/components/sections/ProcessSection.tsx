@@ -7,7 +7,7 @@ const STEPS = [
   {
     num: "01",
     title: "Discover",
-    desc: "Deep listening — understanding your users, business goals, and competitive landscape before touching a single frame.",
+    desc: "Deep listening - understanding your users, business goals, and competitive market before touching a single frame.",
     tags: ["User research", "Stakeholder interviews", "Competitor audit"],
   },
   {
@@ -19,13 +19,13 @@ const STEPS = [
   {
     num: "03",
     title: "Design",
-    desc: "Rapid ideation, wireframes, high-fidelity UI, motion specs, and a scalable design system — obsessive attention to detail.",
+    desc: "Rapid ideation, wireframes, high-fidelity UI, motion specs, and a scalable design system - obsessive attention to detail.",
     tags: ["Wireframes", "Design system", "Prototyping"],
   },
   {
     num: "04",
     title: "Develop",
-    desc: "We build with clean, typed code — Next.js, React Native, or Webflow — using the same quality standards as top-tier teams.",
+    desc: "We build with clean, typed code - Next.js, React Native, or Webflow - using the same quality standards as top-tier teams.",
     tags: ["Next.js", "React Native", "TypeScript"],
   },
   {
@@ -53,7 +53,7 @@ export default function ProcessSection() {
             <h2 className={styles.title}>Our Process,{"\n"}Demystified.</h2>
           </div>
           <p className={styles.sub}>
-            No black-box design. You&apos;re involved at every stage — so the
+            No black-box design. You&apos;re involved at every stage - so the
             final product is exactly what you envisioned, plus the parts you
             didn&apos;t know you needed.
           </p>

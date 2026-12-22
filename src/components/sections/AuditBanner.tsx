@@ -21,7 +21,7 @@ export default function AuditBanner() {
               Want to Know Why Your Current Site Isn&apos;t Converting?
             </h2>
             <p className={styles.desc}>
-              Send us your website URL or Figma link. We&apos;ll record a bespoke 5-minute video breakdown detailing your UI hierarchy flaws, drop-off points, and Core Web Vitals speed bottlenecks — delivered to your inbox within 48 hours. Completely free.
+              Send us your website URL or Figma link. We&apos;ll record a bespoke 5-minute video breakdown detailing your UI hierarchy flaws, drop-off points, and Core Web Vitals speed bottlenecks - delivered to your inbox within 48 hours. Completely free.
             </p>
           </div>
 

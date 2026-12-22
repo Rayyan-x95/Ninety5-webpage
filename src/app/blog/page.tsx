@@ -5,8 +5,8 @@ import styles from "./blog.module.css";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Product Design & Engineering Blog — Expert Guides",
-  description: "Expert guides on UI/UX design costs in India, design system ROI, Core Web Vitals, SaaS dashboard UX, and Next.js engineering — from the Ninety5 Studio team.",
+  title: "Product Design & Engineering Blog - Expert Guides",
+  description: "Expert guides on UI/UX design costs in India, design system ROI, Core Web Vitals, SaaS dashboard UX, and Next.js engineering - from the Ninety5 Studio team.",
   alternates: {
     canonical: "https://www.ninety5.in/blog",
   },
@@ -22,7 +22,7 @@ const blogCollectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": "https://www.ninety5.in/blog#collection",
-  "name": "Ninety5 Studio Blog — Product Design & Engineering Guides",
+  "name": "Ninety5 Studio Blog - Product Design & Engineering Guides",
   "description": "Expert long-form guides on UI/UX design, design systems, Core Web Vitals, and SaaS engineering from the Ninety5 Studio team.",
   "url": "https://www.ninety5.in/blog",
   "publisher": {

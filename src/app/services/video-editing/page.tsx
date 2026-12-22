@@ -21,9 +21,9 @@ const DATA: ServicePageData = {
   slug: "video-editing",
   title: "Video Editing & Motion",
   lead: "High-retention video editing, kinetic typography, and product demos engineered to captivate and convert.",
-  bodyText: "Video is the highest-leverage medium for modern brands. We transform raw screen recordings, live footage, and 3D assets into polished product walkthroughs, viral short-form social cuts (Reels, TikTok, Shorts), kinetic brand films, and high-converting paid ad creatives with dynamic sound design and frame-accurate pacing.",
+  bodyText: "Video is the highest-ROI medium for modern brands. We transform raw screen recordings, live footage, and 3D assets into polished product walkthroughs, viral short-form social cuts (Reels, TikTok, Shorts), kinetic brand films, and high-converting paid ad creatives with dynamic sound design and frame-accurate pacing.",
   capabilities: [
-    { icon: "▷", title: "Product Launch Videos", body: "Sleek 3D product animations and UI walkthroughs that showcase new features with cinematic polish." },
+    { icon: "▷", title: "Product Launch Videos", body: "Sleek 3D product animations and UI walkthroughs that highlight new features with cinematic polish." },
     { icon: "⚡", title: "High-Retention Shorts", body: "Fast-paced, hook-optimized vertical video edits (9:16) designed for maximum organic reach and algorithmic retention.", alt: true },
     { icon: "◆", title: "Kinetic Typography", body: "Bold motion graphics, typography animations, and subtitle styling that deliver key messages without audio." },
     { icon: "🔊", title: "Sound Design & Grading", body: "Bespoke SFX, audio mastering, and color grading that give every frame a premium, broadcast-grade finish.", alt: true },

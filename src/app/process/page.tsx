@@ -64,7 +64,19 @@ const STEPS = [
   {
     num: "01",
     title: "Discovery",
-    desc: "Deep alignment on business goals, technical constraints, and user needs. We audit everything before writing a single line of code.",
+    desc: (
+      <>
+        Deep alignment on business goals, technical constraints, and{" "}
+        <a href="/services/ux-research" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+          user needs
+        </a>
+        . We{" "}
+        <a href="/audit" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+          audit everything
+        </a>{" "}
+        before writing a single line of code.
+      </>
+    ),
     tags: ["Stakeholder Interviews", "Technical Audit", "Goal Mapping"],
   },
   {
@@ -158,7 +170,11 @@ export default function ProcessPage() {
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>
-                Chaos does not scale. Our methodology is a rigidly structured framework designed to eliminate ambiguity, align stakeholders, and ensure that from day one, progress is measurable and tangible. This is how we guarantee delivery.
+                Chaos does not scale. Our methodology is a rigidly structured framework designed to eliminate ambiguity, align stakeholders, and ensure that from day one, progress is measurable and tangible. Every phase maps to a concrete deliverable; the full catalog lives in our{" "}
+                <a href="/services" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+                  design and engineering services
+                </a>
+                . This is how we guarantee delivery.
               </p>
             </div>
           </div>
@@ -170,7 +186,7 @@ export default function ProcessPage() {
             <div className={styles.stepsHeader}>
               <h2 className={styles.stepsTitle}>The Method</h2>
               <p className={styles.stepsSub}>
-                Five phases, zero ambiguity. Every project moves through this framework — no exceptions.
+                Five phases, zero ambiguity. Every project moves through this framework - no exceptions.
               </p>
             </div>
             <div className={styles.steps}>

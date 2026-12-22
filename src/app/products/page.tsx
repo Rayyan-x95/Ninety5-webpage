@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "In-House SaaS Products & Tools",
     description:
-      "Explore in-house digital products, SaaS tools, and open-source engines built by Ninety5 Studio — including Ujrat and Titan.",
+      "Explore in-house digital products, SaaS tools, and open-source engines built by Ninety5 Studio - including Ujrat and Titan.",
     url: "https://www.ninety5.in/products",
     type: "website",
   },
@@ -27,7 +27,7 @@ const PRODUCTS = [
     tagline: "GST Invoicing & Zero-Fee UPI Payments Platform",
     badge: "Free Forever · 0% Commission",
     badgeType: "orange",
-    desc: "Ujrat is Ninety5's in-house platform for India's independent professionals and small agencies: proposals, e-contracts, and GST-compliant invoices — with direct UPI collections that settle payments straight into your bank account at zero gateway commission. The core workspace is free forever.",
+    desc: "Ujrat is Ninety5's in-house platform for India's independent professionals and small agencies: proposals, e-contracts, and GST-compliant invoices - with direct UPI collections that settle payments straight into your bank account at zero gateway commission. The core workspace is free forever.",
     liveUrl: "https://ujrat.ninety5.in/",
     githubUrl: "https://github.com/rayyan-x95/ujrat",
     caseStudyUrl: "/work/ujrat",
@@ -35,9 +35,9 @@ const PRODUCTS = [
     features: [
       "GST engine with intra-state CGST + SGST and inter-state IGST splits, SAC 998314, and locked tax snapshots",
       "GSTR-1 CSV export for friction-free filing",
-      "Direct UPI QR codes & app links with UTR verification — 0% platform commission",
+      "Direct UPI QR codes & app links with UTR verification - 0% platform commission",
       "Zero-signup client portals: proposals, agreements, invoices, and payment-gated file release",
-      "Free-forever core workspace — no subscription tiers, no per-client limits",
+      "Free-forever core workspace - no subscription tiers, no per-client limits",
     ],
     metric: "0%",
     metricLabel: "Gateway Commission",
@@ -85,7 +85,7 @@ export default function ProductsPage() {
         "@type": "CollectionPage",
         "@id": "https://www.ninety5.in/products#webpage",
         "url": "https://www.ninety5.in/products",
-        "name": "Products of Ninety5 — In-House Digital Products & SaaS Tools",
+        "name": "Products of Ninety5 - In-House Digital Products & SaaS Tools",
         "description":
           "In-house digital products, SaaS tools, and open-source engines built by Ninety5 Studio.",
         "isPartOf": {
@@ -145,7 +145,7 @@ export default function ProductsPage() {
               Products of <span className={styles.titleAccent}>Ninety5</span>
             </h1>
             <p className={styles.lead}>
-              We don&apos;t just engineer digital products for global clients — we actively incubate, dogfood, and ship our own high-performance software tools. Explore the in-house product ecosystem engineered under the Ninety5 brand name.
+              We don&apos;t just engineer digital products for global clients - we actively incubate, dogfood, and ship our own high-performance software tools. Explore the in-house product ecosystem engineered under the Ninety5 brand name.
             </p>
           </div>
         </section>

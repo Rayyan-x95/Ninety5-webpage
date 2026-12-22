@@ -6,9 +6,9 @@ import styles from "./ComparisonTable.module.css";
 const COMPARISON_ROWS = [
   {
     criterion: "Delivery Velocity",
-    freelancer: "Variable (4–12 weeks)",
-    agency: "Slow (3–6 months)",
-    ninety5: "2–6 week agile sprints",
+    freelancer: "Variable (4-12 weeks)",
+    agency: "Slow (3-6 months)",
+    ninety5: "2-6 week agile sprints",
     winner: "ninety5",
   },
   {
@@ -35,7 +35,7 @@ const COMPARISON_ROWS = [
   {
     criterion: "Pricing Structure",
     freelancer: "Unpredictable hourly billing",
-    agency: "Heavy $25k–$100k+ overhead",
+    agency: "Heavy $25k-$100k+ overhead",
     ninety5: "Transparent fixed-scope or retainer",
     winner: "ninety5",
   },

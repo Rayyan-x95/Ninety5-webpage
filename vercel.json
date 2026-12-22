@@ -1,3 +1,7 @@
 {
-  "framework": "nextjs"
+  "framework": "nextjs",
+  "redirects": [
+    { "source": "https://ninety5.in/:path*", "destination": "https://www.ninety5.in/:path*", "statusCode": 308 },
+    { "source": "http://ninety5.in/:path*", "destination": "https://www.ninety5.in/:path*", "statusCode": 308 }
+  ]
 }

@@ -20,17 +20,17 @@ const TEARDOWNS = [
   {
     num: "03",
     title: "Core Web Vitals",
-    body: "LCP, INP, and CLS bottlenecks measured on real load paths — because every 100ms of latency costs you roughly 1% in conversion.",
+    body: "LCP, INP, and CLS bottlenecks measured on real load paths - because every 100ms of latency costs you roughly 1% in conversion.",
   },
 ];
 
 const DELIVERABLES = [
-  "A bespoke 5-minute video breakdown — screen-recorded, timestamped, no fluff",
+  "A bespoke 5-minute video breakdown - screen-recorded, timestamped, no fluff",
   "A prioritized fix list: what to repair first, what can wait",
-  "Optional: a transparent, milestone-based quote if you want us to execute — sent only if you ask",
+  "Optional: a transparent, milestone-based quote if you want us to execute - sent only if you ask",
 ];
 
-// In-house, verifiable proof only — client claims stay out until verified (marketing plan OD1)
+// In-house, verifiable proof only - client claims stay out until verified (marketing plan OD1)
 const PROOF = [
   { metric: "100/100", label: "Core Web Vitals on Ujrat, our in-house product" },
   { metric: "0%", label: "Gateway commission on Ujrat's direct UPI payments" },
@@ -79,7 +79,7 @@ export default function AuditClient() {
           </h1>
           <p className={styles.sub}>
             Send us your URL. Get a bespoke 5-minute video teardown of your UX friction,
-            design debt, and Core Web Vitals bottlenecks — delivered within 48 hours. Free.
+            design debt, and Core Web Vitals bottlenecks - delivered within 48 hours. Free.
           </p>
           <div className={styles.ctaRow}>
             <a
@@ -191,12 +191,12 @@ export default function AuditClient() {
                 <div className={styles.successTitle}>Audit Request Received.</div>
                 <p className={styles.successText}>
                   Your teardown is in the queue. Expect the video breakdown in your inbox
-                  within 48 hours — usually sooner.
+                  within 48 hours - usually sooner.
                 </p>
               </div>
             ) : (
               <form className={styles.form} onSubmit={handleSubmit}>
-                <input type="hidden" name="_subject" value="New Free 48h Audit Request — ninety5.in/audit" />
+                <input type="hidden" name="_subject" value="New Free 48h Audit Request - ninety5.in/audit" />
                 <div className={styles.formRow}>
                   <div className={styles.field}>
                     <label className={styles.label} htmlFor="audit-name">Full Name *</label>

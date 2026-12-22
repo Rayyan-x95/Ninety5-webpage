@@ -52,10 +52,9 @@ export default function HeroSection() {
         <div className={styles.content}>
           {/* Main Hero Headline */}
           <h1 ref={headlineRef} className={styles.headline}>
-            <span>We Design</span>{" "}
-            <span className={styles.headlineHighlight}>&amp; Build</span><br />
-            Digital <span className={styles.headlineAccent}>Products</span><br />
-            <span>That Define <span className={styles.headlineStrike}>Industries.</span></span>
+            <span>UI/UX &amp; <span className={styles.headlineHighlight}>Graphic Design</span> Studio</span><br />
+            in Chennai That Ships<br />
+            <span className={styles.headlineAccent}>Production Code.</span>
           </h1>
         </div>
       </div>

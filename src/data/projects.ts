@@ -27,9 +27,9 @@ export const PROJECTS: Project[] = [
   {
     id: "ujrat",
     category: "In-House SaaS Tool",
-    title: "Ujrat — Free GST Invoicing & Zero-Fee UPI Payments Platform",
+    title: "Ujrat - Free GST Invoicing & Zero-Fee UPI Payments Platform",
     description: "In-house platform for Indian freelancers and agencies: proposals, e-contracts, GST-compliant invoices (CGST/SGST/IGST), GSTR-1 CSV export, and direct zero-commission UPI collections.",
-    longDescription: "Ujrat (أجرة - compensation / wage) is Ninety5's in-house platform for India's independent professionals and small agencies. It unifies the full client-billing workflow — proposals, e-contracts, and GST-compliant invoices — with direct UPI collections that settle payments straight into the freelancer's bank account at zero gateway commission. The GST engine inspects workspace state and the client's place of supply to apply the correct CGST + SGST or IGST split under SAC 998314, exports GSTR-1 CSV reports, and locks issued tax snapshots. Client handoff runs through zero-signup private portals: clients review proposals, accept contracts, view invoices, and receive files gated on payment — no account required.",
+    longDescription: "Ujrat (أجرة - compensation / wage) is Ninety5's in-house platform for India's independent professionals and small agencies. It unifies the full client-billing workflow - proposals, e-contracts, and GST-compliant invoices - with direct UPI collections that settle payments straight into the freelancer's bank account at zero gateway commission. The GST engine inspects workspace state and the client's place of supply to apply the correct CGST + SGST or IGST split under SAC 998314, exports GSTR-1 CSV reports, and locks issued tax snapshots. Client handoff runs through zero-signup private portals: clients review proposals, accept contracts, view invoices, and receive files gated on payment - no account required.",
     metric: "0%",
     metricLabel: "Gateway Commission",
     color: "#232323",
@@ -51,20 +51,20 @@ export const PROJECTS: Project[] = [
     ],
     solutions: [
       "Engineered a GST calculator that derives the correct tax split from workspace state and place of supply, exports GSTR-1 CSV, and locks issued tax snapshots against edits.",
-      "Built zero-auth client portals with payment-gated file release — one private link for everything clients need, no account ever required.",
+      "Built zero-auth client portals with payment-gated file release - one private link for everything clients need, no account ever required.",
       "Integrated dynamic UPI QR codes and app links with UTR verification, so settlements land directly in the freelancer's bank account with a 0% platform commission."
     ],
     results: [
       "100/100 Core Web Vitals score on the production build.",
-      "Core workspace free forever — no subscription tiers and no per-client limits.",
+      "Core workspace free forever - no subscription tiers and no per-client limits.",
       "Open-source GitHub repository; payments settle directly to the freelancer's UPI ID."
     ]
   },
   {
     id: "titan",
     category: "Life OS & Productivity PWA",
-    title: "Titan — Offline-First Life OS & Productivity PWA",
-    description: "In-house PWA built as a Life OS — routine trackers, goal milestones, deep work timers, and personal asset management.",
+    title: "Titan - Offline-First Life OS & Productivity PWA",
+    description: "In-house PWA built as a Life OS - routine trackers, goal milestones, deep work timers, and personal asset management.",
     longDescription: "Titan is Ninety5's flagship Life OS Progressive Web Application (PWA). Engineered for peak personal productivity and executive cognitive clarity, Titan unifies habit tracking, priority matrix workflows, time blocking, and personal asset management into a brutalist, distraction-free desktop and mobile interface. With full offline PWA service workers, instant IndexedDB synchronization, and sub-100ms response times, Titan provides a reliable daily command center.",
     metric: "100%",
     metricLabel: "Offline PWA Capable",
@@ -98,11 +98,11 @@ export const PROJECTS: Project[] = [
   {
     id: "atlas",
     category: "SaaS Platform",
-    title: "Atlas — B2B Analytics Dashboard (Concept Study)",
+    title: "Atlas - B2B Analytics Dashboard (Concept Study)",
     description: "Concept exploration: a brutalist, high-contrast analytics dashboard designed for real-time, multi-dimensional data at enterprise scale.",
-    longDescription: "Atlas is an independent concept study — a specification for what a high-performance analytics engine could look like. We reimagined the data-visualization layer for teams sitting on massive datasets: a brutalist, high-contrast interface that prioritizes actionable insights over vanity metrics, with performance budgets for 1M+ data points. Unshipped spec work, shown as a capability demonstration — not a client engagement.",
+    longDescription: "Atlas is an independent concept study - a specification for what a high-performance analytics engine could look like. We reimagined the data-visualization layer for teams sitting on massive datasets: a brutalist, high-contrast interface that prioritizes actionable insights over vanity metrics, with performance budgets for 1M+ data points. Unshipped spec work, shown as a capability demonstration - not a client engagement.",
     metric: "1M+",
-    metricLabel: "Data points — spec target",
+    metricLabel: "Data points - spec target",
     color: "#232323",
     accent: "#2D80C3",
     span: "large",
@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     solutions: [
       "Implemented a custom SVG-based charting library for hardware acceleration.",
       "Developed a modular widget system for personalized dashboard views.",
-      "Utilized Next.js Server Components for aggressive data fetching optimization."
+      "used Next.js Server Components for aggressive data fetching optimization."
     ],
     results: [
       "A documented design language for real-time, multi-dimensional analytics.",
@@ -128,9 +128,9 @@ export const PROJECTS: Project[] = [
   {
     id: "bloom",
     category: "Mobile App",
-    title: "Bloom — Wellness App (Concept Study)",
-    description: "Concept exploration: a bold, high-contrast wellness app with conversational AI coaching — designed and specified, not shipped.",
-    longDescription: "Bloom is an independent concept study for a wellness platform with AI-powered personalized health coaching. The goal was a mobile experience that feels calm yet energetic, breaking away from the typical 'soft' wellness aesthetic with a bold, high-contrast look that demands engagement and consistency. Unshipped spec work — a design-and-engineering demonstration, not a client engagement.",
+    title: "Bloom - Wellness App (Concept Study)",
+    description: "Concept exploration: a bold, high-contrast wellness app with conversational AI coaching - designed and specified, not shipped.",
+    longDescription: "Bloom is an independent concept study for a wellness platform with AI-powered personalized health coaching. The goal was a mobile experience that feels calm yet energetic, breaking away from the typical 'soft' wellness aesthetic with a bold, high-contrast look that demands engagement and consistency. Unshipped spec work - a design-and-engineering demonstration, not a client engagement.",
     metric: "60fps",
     metricLabel: "Habit-animation target (spec)",
     color: "#0A1628",
@@ -159,9 +159,9 @@ export const PROJECTS: Project[] = [
   {
     id: "forge",
     category: "Brand Identity",
-    title: "Forge — Developer Tools (Concept Study)",
-    description: "Concept study: a 'code-first' brand system for an open-source developer toolchain — monospaced identity, generative binary patterns, Brand API.",
-    longDescription: "Forge is an independent brand concept for a developer toolchain — a specification for what an industrial-strength open-source identity could look like. The 'Code-First' design system was built to live in terminal windows and enterprise dashboards alike, unifying many sub-projects under one visual grammar. Unshipped spec work, shown as a capability demonstration.",
+    title: "Forge - Developer Tools (Concept Study)",
+    description: "Concept study: a 'code-first' brand system for an open-source developer toolchain - monospaced identity, generative binary patterns, Brand API.",
+    longDescription: "Forge is an independent brand concept for a developer toolchain - a specification for what an industrial-strength open-source identity could look like. The 'Code-First' design system was built to live in terminal windows and enterprise dashboards alike, unifying many sub-projects under one visual grammar. Unshipped spec work, shown as a capability demonstration.",
     metric: "15+",
     metricLabel: "Sub-projects unified (spec scope)",
     color: "#1A0828",
@@ -189,9 +189,9 @@ export const PROJECTS: Project[] = [
   {
     id: "orbit",
     category: "Web App",
-    title: "Orbit — Project Management (Concept Study)",
-    description: "Concept exploration: a modular project management suite designed for async, remote-first engineering teams — desktop-class speed, keyboard-first.",
-    longDescription: "Orbit is an independent concept study: project management stripped of the bloat, designed for high-velocity engineering teams that prioritize speed, keyboard shortcuts, and deep Git integration. The spec engineers a web experience that feels like a desktop application. Unshipped spec work — not a client engagement.",
+    title: "Orbit - Project Management (Concept Study)",
+    description: "Concept exploration: a modular project management suite designed for async, remote-first engineering teams - desktop-class speed, keyboard-first.",
+    longDescription: "Orbit is an independent concept study: project management stripped of the bloat, designed for high-velocity engineering teams that prioritize speed, keyboard shortcuts, and deep Git integration. The spec engineers a web experience that feels like a desktop application. Unshipped spec work - not a client engagement.",
     metric: "Sub-2s",
     metricLabel: "Complex-board load budget (spec)",
     color: "#0A1A10",
@@ -204,10 +204,10 @@ export const PROJECTS: Project[] = [
     challenges: [
       "Eliminating UI lag in complex project boards with 500+ tasks.",
       "Designing a keyboard-only navigation system for power users.",
-      "Implementing a robust offline-sync engine for distributed teams."
+      "Implementing an offline-sync engine for distributed teams."
     ],
     solutions: [
-      "Utilized virtualization and Canvas-based rendering for large boards.",
+      "used virtualization and Canvas-based rendering for large boards.",
       "Created a command-palette-first navigation architecture.",
       "Engineered a conflict-resolution system using CRDTs for real-time collaboration."
     ],

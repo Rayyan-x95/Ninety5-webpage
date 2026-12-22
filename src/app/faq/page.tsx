@@ -37,7 +37,7 @@ const faqSchema = {
       "name": "What is your technology stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Next.js, React, TypeScript, React Native, and robust headless CMS solutions (Sanity, Contentful). For e-commerce: Shopify Hydrogen. We use what is proven, fast, and scalable."
+        "text": "Next.js, React, TypeScript, React Native, and headless CMS solutions (Sanity, Contentful). For e-commerce: Shopify Hydrogen. We use what is proven, fast, and scalable."
       }
     },
     {
@@ -45,7 +45,7 @@ const faqSchema = {
       "name": "What is a typical project timeline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most projects range from 8 to 16 weeks depending on technical complexity. Discovery & Strategy: 2 weeks. Design & Engineering: 4–10 weeks. QA & Launch: 2 weeks."
+        "text": "Most projects range from 8 to 16 weeks depending on technical complexity. Discovery & Strategy: 2 weeks. Design & Engineering: 4-10 weeks. QA & Launch: 2 weeks."
       }
     },
     {

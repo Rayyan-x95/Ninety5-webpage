@@ -24,7 +24,7 @@ const STAGES = [
     num: "03",
     tag: "ENGINEERING // NEXT.JS",
     title: "Full-Stack RSC Architecture",
-    desc: "We write strict TypeScript and utilize React 19 Server Components to eliminate client-side JavaScript bloat and ensure sub-second loads.",
+    desc: "We write strict TypeScript and use React 19 Server Components to eliminate client-side JavaScript bloat and ensure sub-second loads.",
     telemetry: "BUNDLE // < 95KB ZERO-JS SERVER CORE",
   },
   {
@@ -37,7 +37,7 @@ const STAGES = [
 ];
 
 const CODE_SNIPPETS = {
-  page: `// app/analytics/page.tsx — React 19 Server Component
+  page: `// app/analytics/page.tsx - React 19 Server Component
 import { getPerformanceMetrics } from "@/lib/telemetry";
 import { MetricChart } from "@/components/MetricChart";
 
@@ -54,7 +54,7 @@ export default async function AnalyticsPage() {
     </main>
   );
 }`,
-  telemetry: `// lib/telemetry.ts — Edge Data Pipeline
+  telemetry: `// lib/telemetry.ts - Edge Data Pipeline
 export async function getPerformanceMetrics(opts: { cache: string }) {
   const start = performance.now();
   const res = await fetch("https://api.ninety5.in/v1/telemetry", {
@@ -65,7 +65,7 @@ export async function getPerformanceMetrics(opts: { cache: string }) {
 
   return { ...data, latency: \`\${latency}ms\` };
 }`,
-  schema: `// prisma/schema.prisma — Tokenized Database Model
+  schema: `// prisma/schema.prisma - Tokenized Database Model
 model SystemAudit {
   id           String   @id @default(cuid())
   domain       String   @unique

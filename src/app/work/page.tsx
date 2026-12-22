@@ -7,7 +7,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Selected Work & Case Studies",
   description:
-    "A curated archive of our most impactful digital products, design systems, and web applications — from SaaS platforms to high-converting brand identities.",
+    "A curated archive of our most impactful digital products, design systems, and web applications - from SaaS platforms to high-converting brand identities.",
   alternates: {
     canonical: "https://www.ninety5.in/work",
   },
@@ -90,7 +90,19 @@ export default function WorkPage() {
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>
-                Talk is cheap. Execution is everything. Below is a curated selection of our finest work — from complex enterprise software to highly disruptive consumer branding. We let the portfolio do the heavy lifting.
+                Talk is cheap. Execution is everything. Below is a curated selection of our finest work - from complex enterprise software to highly disruptive consumer branding. Every build ships through our{" "}
+                <a href="/services" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+                  design and engineering services
+                </a>
+                , and our own open-source products (Ujrat, Titan) are documented on the{" "}
+                <a href="/products" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+                  products page
+                </a>
+                . Want to know what a build like this costs? Start with a free{" "}
+                <a href="/audit" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 700 }}>
+                  48-hour audit
+                </a>
+                .
               </p>
             </div>
           </div>

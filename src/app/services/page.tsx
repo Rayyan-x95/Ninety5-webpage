@@ -25,7 +25,7 @@ const DESIGN_SERVICES = [
   {
     icon: "◈",
     title: "Product Design",
-    desc: "End-to-end UX/UI — from discovery and wireframes to pixel-perfect interfaces that drive outcomes.",
+    desc: "End-to-end UX/UI - from discovery and wireframes to pixel-perfect interfaces that drive outcomes.",
   },
   {
     icon: "⬡",
@@ -50,7 +50,7 @@ const DESIGN_SERVICES = [
   {
     icon: "○",
     title: "Design Audits",
-    desc: "Comprehensive review of existing products — identifying UX friction, accessibility, and visual debt.",
+    desc: "Comprehensive review of existing products - identifying UX friction, accessibility, and visual debt.",
   },
 ];
 
@@ -96,7 +96,7 @@ const DEV_SERVICES = [
   {
     icon: "⚡",
     title: "Static & Marketing Sites",
-    desc: "Fast, SEO-optimised websites with sub-second page loads and seamless headless CMS integration.",
+    desc: "Fast, SEO-optimised websites with sub-second page loads and headless CMS integration.",
   },
   {
     icon: "⬢",
@@ -136,10 +136,10 @@ export default function ServicesPage() {
                   <span className={styles.eyebrowLine} />
                   <span className={styles.eyebrowText}>NINETY5 CAPABILITIES</span>
                 </div>
-                <h1 className={styles.title}>Our Services</h1>
+                <h1 className={styles.title}>Design &amp; Engineering Services in Chennai</h1>
               </div>
               <p className={styles.sub}>
-                We combine product strategy, world-class design craft, and engineering precision under one roof. No silos, no handoff friction.
+                We combine product strategy, senior design craft, and engineering precision under one roof. No silos, no handoff friction.
               </p>
             </div>
 

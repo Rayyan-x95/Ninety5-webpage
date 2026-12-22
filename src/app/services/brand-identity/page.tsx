@@ -21,11 +21,11 @@ const DATA: ServicePageData = {
   slug: "brand-identity",
   title: "Brand Identity",
   lead: "Forging iconic, high-contrast visual identities that demand attention and command market authority.",
-  bodyText: "In a saturated market, playing it safe is the riskiest strategy. We build unapologetic, brutalist brand identities that combine custom typography, vibrant color palettes, and motion language. We help modern digital-first brands cut through the noise and establish unmistakable visual presence.",
+  bodyText: "In a saturated market, playing it safe is the riskiest strategy. We build unapologetic, brutalist brand identities that combine custom typography, striking color palettes, and motion language. We help modern digital-first brands cut through the noise and establish unmistakable visual presence.",
   capabilities: [
     { icon: "✦", title: "Logo Design", body: "Scalable visual marks, wordmarks, and sub-brands engineered to work across terminals, mobile screens, and billboards." },
     { icon: "▩", title: "Typography", body: "Bespoke font curation and custom typesetting designed for maximum visual weight and brand personality.", alt: true },
-    { icon: "▧", title: "Color Systems", body: "Vibrant, high-contrast color palettes built for high accessibility compliance and digital impact." },
+    { icon: "▧", title: "Color Systems", body: "Bold, high-contrast color palettes built for high accessibility compliance and digital impact." },
     { icon: "◰", title: "Asset Systems", body: "Modular social media templates, presentation decks, and marketing collateral for unified communication.", alt: true },
   ],
   deliverables: [

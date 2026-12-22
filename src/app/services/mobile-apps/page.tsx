@@ -24,8 +24,8 @@ const DATA: ServicePageData = {
   bodyText: "Mobile experiences demand extreme responsiveness. We engineer cross-platform mobile apps that combine fluid 60fps animations with offline-first support. We bridge the gap between platforms, allowing you to ship to both Apple and Google stores using a unified codebase.",
   capabilities: [
     { icon: "◉", title: "React Native", body: "Shared codebases with native UI performance, ensuring fast feature delivery across platforms." },
-    { icon: "⬡", title: "Device APIs", body: "Seamless integration with Bluetooth, GPS location, Apple HealthKit, camera modules, and push notifications.", alt: true },
-    { icon: "▧", title: "Offline Support", body: "Robust local database syncing using SQLite or WatermelonDB for offline functionality." },
+    { icon: "⬡", title: "Device APIs", body: "Direct integration with Bluetooth, GPS location, Apple HealthKit, camera modules, and push notifications.", alt: true },
+    { icon: "▧", title: "Offline Support", body: "Reliable local database syncing using SQLite or WatermelonDB for offline functionality." },
     { icon: "◰", title: "App Store Ops", body: "Handling provisioning, testing via TestFlight, App Store submissions, and metadata optimization.", alt: true },
   ],
   deliverables: [
@@ -42,7 +42,7 @@ const DATA: ServicePageData = {
     { num: "04", title: "Publishing", desc: "Submitting builds to Apple App Store and Google Play." },
   ],
   expandedIntro: "A successful mobile app requires careful attention to memory management, storage caching, and touch-interaction physics. We construct high-fidelity applications designed to minimize battery drain and load data instantly.",
-  processDetails: "We build apps using Expo and React Native, utilizing Reanimated for fluid 60fps gesture animations. We configure secure token storage, set up background sync workers, and integrate real-time notifications to maximize retention and user engagement.",
+  processDetails: "We build apps using Expo and React Native, using Reanimated for fluid 60fps gesture animations. We configure secure token storage, set up background sync workers, and integrate real-time notifications to maximize retention and user engagement.",
   deliverablesDetails: "Deliverables include the React Native repository, configured Expo workspaces, compilation scripts, App Store and Google Play developer center setup, provisioning profiles, and backend API connection schemas.",
   timelineDetails: "Mobile app developments run for 8 to 14 weeks from first architectural prototype to production launch.",
   outcomesDetails: "Clients receive a fast, native-feeling app on both stores with single-codebase maintenance, high reviews, and reliable push notifications.",

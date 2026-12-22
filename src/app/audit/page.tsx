@@ -7,7 +7,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Free 48-Hour UX & Performance Audit",
   description:
-    "Get a free 48-hour UX teardown: UI hierarchy flaws, drop-off points, and Core Web Vitals bottlenecks — delivered as a bespoke video breakdown. No sales pitch.",
+    "Get a free 48-hour UX teardown: UI hierarchy flaws, drop-off points, and Core Web Vitals bottlenecks - delivered as a bespoke video breakdown. No sales pitch.",
   alternates: {
     canonical: "https://www.ninety5.in/audit",
   },
@@ -42,7 +42,7 @@ const auditSchema = {
         "@type": "Offer",
         price: 0,
         priceCurrency: "INR",
-        description: "Free — no sales pitch",
+        description: "Free - no sales pitch",
       },
     },
     {

@@ -37,7 +37,7 @@ export default function Header() {
         <Link href="/" className={styles.logo} id="header-logo">
           <Image
             src="/logo-header.png"
-            alt="Ninety5 Studio — High-Performance Product Design & Engineering"
+            alt="Ninety5 Studio - High-Performance Product Design & Engineering"
             width={168}
             height={48}
             className={styles.logoImage}

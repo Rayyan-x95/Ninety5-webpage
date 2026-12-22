@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Ninety5 — Chennai Design Studio",
+  title: "About Ninety5 - Chennai Design Studio",
   description:
     "Ninety5 is a brutalist design and engineering collective in Chennai. We build high-converting SaaS products, pitch decks, and digital experiences.",
   alternates: {
@@ -40,18 +40,20 @@ const aboutSchema = {
   }
 };
 
-const CAPABILITIES = [
+const CAPABILITIES: { num: string; title: string; body: string; alt: boolean; link?: string }[] = [
   {
     num: "2",
     title: "Open-Source Products",
-    body: "Ujrat and Titan are live, open source, and run in production — every performance claim on this site is one we ship ourselves.",
+    body: "Ujrat and Titan are live, open source, and run in production - every performance claim on this site is one we ship ourselves.",
     alt: false,
+    link: "/products",
   },
   {
     num: "48h",
     title: "Free Design Audit",
-    body: "Every inquiry starts with a free 48-hour UX and performance audit — video teardown, prioritized fixes, no sales pitch.",
+    body: "Every inquiry starts with a free 48-hour UX and performance audit - video teardown, prioritized fixes, no sales pitch.",
     alt: true,
+    link: "/audit",
   },
   {
     num: "2023",
@@ -62,7 +64,7 @@ const CAPABILITIES = [
   {
     num: "24h",
     title: "Response Time",
-    body: "We typically respond to all inquiries within 24 hours with actionable feedback — no waiting, no ambiguity.",
+    body: "We typically respond to all inquiries within 24 hours with actionable feedback - no waiting, no ambiguity.",
     alt: true,
   },
 ];
@@ -145,7 +147,15 @@ export default function AboutPage() {
                 >
                   Mohammed Rayyan M
                 </a>{" "}
-                in 2023, Ninety5 began shipping design and code as one discipline — and building its own products in the open. We label concept work as concept, and we only publish client results that are real and approved. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
+                in 2023, Ninety5 began shipping{" "}
+                <a href="/services" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 800 }}>
+                  design and code as one discipline
+                </a>{" "}
+                - and building{" "}
+                <a href="/products" style={{ color: "var(--color-brand-blue)", textDecoration: "underline", fontWeight: 800 }}>
+                  its own products
+                </a>{" "}
+                in the open. We label concept work as concept, and we only publish client results that are real and approved. We are not a traditional agency. Traditional agencies are bloated, slow, and overly diplomatic. We are a collective of senior operators who believe in raw execution, high standards, and extreme velocity. We build products that disrupt industries.
               </p>
             </div>
           </div>
@@ -163,7 +173,15 @@ export default function AboutPage() {
               {CAPABILITIES.map((c) => (
                 <div key={c.title} className={`${styles.card} ${c.alt ? styles.cardAlt : ""}`}>
                   <div className={styles.cardNum}>{c.num}</div>
-                  <div className={styles.cardTitle}>{c.title}</div>
+                  <div className={styles.cardTitle}>
+                    {c.link ? (
+                      <a href={c.link} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}>
+                        {c.title}
+                      </a>
+                    ) : (
+                      c.title
+                    )}
+                  </div>
                   <p className={styles.cardBody}>{c.body}</p>
                 </div>
               ))}

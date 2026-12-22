@@ -21,7 +21,7 @@ const DATA: ServicePageData = {
   slug: "branded-content",
   title: "Branded Content Suite",
   lead: "An end-to-end branded content engine designed to build authority, dominate feeds, and generate organic inbound pipeline.",
-  bodyText: "Consistent, high-quality content is what separates commodity brands from category leaders. Our Branded Content Creation Suite provides founders, marketing teams, and tech startups with a recurring engine of editorial graphics, LinkedIn thought leadership carousels, newsletter design, and viral social assets — all built strictly on your brand design system.",
+  bodyText: "Consistent, high-quality content is what separates commodity brands from category leaders. Our Branded Content Creation Suite provides founders, marketing teams, and tech startups with a recurring engine of editorial graphics, LinkedIn thought leadership carousels, newsletter design, and viral social assets - all built strictly on your brand design system.",
   capabilities: [
     { icon: "◩", title: "LinkedIn Carousels & Decks", body: "High-density, beautifully formatted slide carousels that drive hundreds of thousands of organic impressions." },
     { icon: "✦", title: "Newsletter & Editorial Design", body: "Custom email template architectures (Substack, Beehiiv, ConvertKit) with distinctive header illustrations and section dividers.", alt: true },

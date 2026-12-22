@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Proof & Process | Ninety5 Studio",
     description:
-      "No invented client names, no fabricated reviews — live open-source products, labeled concept work, and a free 48-hour audit you can verify.",
+      "No invented client names, no fabricated reviews - live open-source products, labeled concept work, and a free 48-hour audit you can verify.",
     url: "https://www.ninety5.in/testimonials",
     type: "website",
   },
@@ -28,27 +28,27 @@ const STATS = [
   { num: SITE_STATS.fabricatedReviews, suffix: "", label: "Fabricated Reviews" },
 ];
 
-// Verifiable-only proof — no invented clients, no fake quotes (OD1 policy, 2026-12-19).
+// Verifiable-only proof - no invented clients, no fake quotes (OD1 policy, 2026-12-19).
 const PROOF = [
   {
-    quote: "Ujrat is live, open source, and free forever — 0% gateway commission, with payments settling straight into a freelancer's UPI ID. The proof we point everyone to.",
+    quote: "Ujrat is live, open source, and free forever - 0% gateway commission, with payments settling straight into a freelancer's UPI ID. The proof we point everyone to.",
     author: "ujrat.ninety5.in",
     role: "In-house product · Open source",
     featured: true,
   },
   {
-    quote: "Titan is our offline-first Life OS PWA — built, shipped, and open-sourced by the same hands that build client work.",
+    quote: "Titan is our offline-first Life OS PWA - built, shipped, and open-sourced by the same hands that build client work.",
     author: "titan.ninety5.in",
     role: "In-house product · Open source",
     alt: true,
   },
   {
-    quote: "Every engagement starts with a free 48-hour UX and performance audit — a video teardown with prioritized fixes. No sales pitch, no commitment.",
+    quote: "Every engagement starts with a free 48-hour UX and performance audit - a video teardown with prioritized fixes. No sales pitch, no commitment.",
     author: "48h",
     role: "Free audit turnaround",
   },
   {
-    quote: "Response within 24 hours, weekly Loom walkthroughs, and 24/7 Figma access — the same process, on every engagement.",
+    quote: "Response within 24 hours, weekly Loom walkthroughs, and 24/7 Figma access - the same process, on every engagement.",
     author: "24h",
     role: "Response time",
     alt: true,
@@ -109,7 +109,7 @@ export default function TestimonialsPage() {
                 marginBottom: "2rem",
               }}
             >
-              We don&apos;t publish testimonials we can&apos;t verify — and we don&apos;t invent them.
+              We don&apos;t publish testimonials we can&apos;t verify - and we don&apos;t invent them.
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>
@@ -168,7 +168,7 @@ export default function TestimonialsPage() {
             <div className={styles.logosGrid}>
               <div className={styles.logoItem}>
                 <div className={styles.logoItemText}>Verified client case studies</div>
-                <div className={styles.logoItemSub}>Published only with real numbers and client approval — never before.</div>
+                <div className={styles.logoItemSub}>Published only with real numbers and client approval - never before.</div>
               </div>
             </div>
           </div>

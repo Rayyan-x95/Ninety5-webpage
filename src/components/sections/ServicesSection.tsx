@@ -4,7 +4,7 @@ import { useReveal } from "@/hooks/useReveal";
 import styles from "./ServicesSection.module.css";
 
 const DESIGN_SERVICES = [
-  { icon: "◈", title: "Product Design", desc: "End-to-end UX/UI — discovery, wireframes, and pixel-perfect interfaces.", link: "/services/product-design" },
+  { icon: "◈", title: "Product Design", desc: "End-to-end UX/UI - discovery, wireframes, and pixel-perfect interfaces.", link: "/services/product-design" },
   { icon: "⬡", title: "Brand Identity", desc: "Logos, visual systems, and identities that make your brand unmistakable.", link: "/services/brand-identity" },
   { icon: "◎", title: "Design Systems", desc: "Scalable component libraries and token-driven systems for growing teams.", link: "/services/design-systems" },
   { icon: "▦", title: "UX Research", desc: "User interviews and data-driven insights to sharpen your product.", link: "/services/ux-research" },
@@ -41,7 +41,7 @@ export default function ServicesSection() {
             <h2 className={styles.title}>The Full Stack,{"\n"}End to End.</h2>
           </div>
           <p className={styles.sub}>
-            From the first pixel to the final deploy — we cover every layer of
+            From the first pixel to the final deploy - we cover every layer of
             the product stack so you don&apos;t have to juggle vendors.
           </p>
         </div>
@@ -111,7 +111,7 @@ export default function ServicesSection() {
         <div className={`reveal ${styles.cta}`}>
           <div>
             <div className={styles.ctaText}>Need the full stack?</div>
-            <div className={styles.ctaSub}>Tell us what you&apos;re building — we&apos;ll handle the rest.</div>
+            <div className={styles.ctaSub}>Tell us what you&apos;re building - we&apos;ll handle the rest.</div>
           </div>
           <a href="/contact" className="btn btn-secondary btn-large" id="services-cta-btn">
             Start a Project ↗

@@ -33,19 +33,19 @@ const SECTIONS = [
     num: "01",
     id: "acceptance",
     title: "Acceptance of Terms",
-    body: "By engaging Ninety5 Studio (registered in Chennai, India) for any service — whether through a signed proposal, email confirmation, or payment — you agree to be bound by these Terms of Service. If you do not agree, you must not engage our services.",
+    body: "By engaging Ninety5 Studio (registered in Chennai, India) for any service - whether through a signed proposal, email confirmation, or payment - you agree to be bound by these Terms of Service. If you do not agree, you must not engage our services.",
     items: [],
   },
   {
     num: "02",
     id: "services",
     title: "Services",
-    body: "Ninety5 Studio provides design and engineering services including but not limited to Product Design, Brand Identity, Design Systems, Web Development, Mobile App Development, and UX Research. The exact scope of services for each engagement is defined in a written proposal or Statement of Work (SOW) agreed by both parties prior to commencement.",
+    body: "Ninety5 Studio provides design and engineering services including but not limited to Product Design, Brand Identity, Design Systems, Web Development, Mobile App Development, and UX Research. The exact scope of services for each engagement is defined in a written proposal or Statement of Work (SOW) agreed by both parties prior to the start of work.",
     items: [
       "All work is performed to the specifications agreed in the SOW",
       "Changes to scope must be documented in a written Change Request",
       "Timelines are contingent on timely client feedback and approvals",
-      "We reserve the right to showcase completed work in our portfolio unless NDA prohibits",
+      "We reserve the right to feature completed work in our portfolio unless NDA prohibits",
     ],
   },
   {
@@ -77,7 +77,7 @@ const SECTIONS = [
     num: "05",
     id: "confidentiality",
     title: "Confidentiality",
-    body: "Both parties agree to keep confidential all proprietary information disclosed during the engagement. This obligation survives the termination of the engagement for a period of two (2) years. A mutual NDA can be executed at the client's request prior to commencement.",
+    body: "Both parties agree to keep confidential all proprietary information disclosed during the engagement. This obligation survives the termination of the engagement for a period of two (2) years. A mutual NDA can be executed at the client's request prior to the start of work.",
     items: [],
   },
   {
@@ -115,7 +115,7 @@ export default function TermsOfServicePage() {
             </p>
             <div style={{ borderLeft: "4px solid var(--color-brand-orange)", paddingLeft: "1.75rem", maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "1.125rem", color: "var(--color-dark)", lineHeight: 1.8, fontWeight: 500 }}>
-                We believe in radical transparency — about our process, our pricing, and our legal framework. These terms protect both parties and ensure every engagement is successful. Last updated: May 2025.
+                We believe in radical transparency - about our process, our pricing, and our legal framework. These terms protect both parties and ensure every engagement is successful. Last updated: May 2025.
               </p>
             </div>
           </div>

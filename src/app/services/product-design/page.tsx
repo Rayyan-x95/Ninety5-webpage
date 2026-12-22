@@ -24,7 +24,7 @@ const DATA: ServicePageData = {
   bodyText: "Great products are not designed by accident. They are engineered through rigorous user research, relentless prototyping, and an obsession with mapping intuitive workflows. We own the complete design lifecycle from initial insight to visual design system, delivering production-ready Figma specifications that bridge the gap to code.",
   capabilities: [
     { icon: "⬡", title: "UX Strategy", body: "User research, journey mapping, and information architecture that eliminates friction before a pixel is pushed." },
-    { icon: "◫", title: "UI Design", body: "High-fidelity interfaces that are both strikingly beautiful and ruthlessly functional — built in Figma with production precision.", alt: true },
+    { icon: "◫", title: "UI Design", body: "High-fidelity interfaces that are both strikingly beautiful and ruthlessly functional - built in Figma with production precision.", alt: true },
     { icon: "◎", title: "Interaction Design", body: "Micro-animations, transitions, and state management that make every interaction feel considered and premium." },
     { icon: "▦", title: "Usability Testing", body: "Remote and in-person testing sessions with real users to validate assumptions before engineering begins.", alt: true },
   ],
@@ -45,7 +45,7 @@ const DATA: ServicePageData = {
   processDetails: "Our process is collaborative and open. We begin with user discovery to understand pain points, mapping user journeys and validation patterns. We build interactive wireframes to validate layout ideas early, followed by high-fidelity design sprints in Figma. Weekly review sessions keep stakeholders in the loop.",
   deliverablesDetails: "You receive fully annotated, responsive design systems in Figma. This includes comprehensive component libraries, typography hierarchies, auto-layout definitions, and spacing tokens, alongside high-fidelity interactive flow prototypes and detailed developer handoff files.",
   timelineDetails: "A typical product design project runs for 6 to 10 weeks, depending on the volume of screens and flow complexity.",
-  outcomesDetails: "Clients typically see improved conversion rates, reduced onboarding drop-offs, and significantly faster engineering velocity due to clean design specs.",
+  outcomesDetails: "Clients typically see improved conversion rates, reduced onboarding drop-offs, and faster engineering velocity due to clean design specs.",
   caseStudyIds: ["atlas", "bloom"],
   relatedPosts: [
     {

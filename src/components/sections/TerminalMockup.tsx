@@ -53,7 +53,7 @@ export default function TerminalMockup() {
             <span className={styles.termDotY} />
             <span className={styles.termDotG} />
           </div>
-          <span className={styles.termTitle}>ninety5 — zsh</span>
+          <span className={styles.termTitle}>ninety5 - zsh</span>
           <div className={styles.termActions}>
             <span className={styles.termLive}>
               <span className={styles.termLiveDot} />
